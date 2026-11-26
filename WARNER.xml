@@ -1674,7 +1674,8 @@
 <desc lang="es">9:00 A.M</desc>
 </programme>
 <programme start="20261116042000 -0500" stop="20261116050000 -0500" channel="WC.co">
-<title lang="es">Cobra Kai Bad Eggs</title>
+<title lang="es">Cobra Kai</title>
+<desc lang="es">Bad Eggs</desc>
 </programme>
 <programme start="20261116050000 -0500" stop="20261116053900 -0500" channel="WC.co">
 <title lang="es">Hollywood one on one</title>
@@ -2410,7 +2411,8 @@
 <desc lang="es">Cuando el Grinch, un ogro que odia la Navidad, decide robarse los regalos, conoce a una niña que tampoco siente el espíritu navideño. Ambos tienen muchas cosas en común y juntos van a descubrirlas.</desc>
 </programme>
 <programme start="20261121114000 -0500" stop="20261121132100 -0500" channel="WC.co">
-<title lang="es">La herencia del Sr. Deeds Para el conocido propietario de Deeds Pizza la vida es fácil en el pequeño restaurante del pueblo, hasta que el empresario Chuck Cedar trae la noticia de que está a punto de amasar un tipo de pasta diferente.</title>
+<title lang="es">La herencia del Sr. Deeds</title>
+<desc lang="es">Para el conocido propietario de Deeds Pizza la vida es fácil en el pequeño restaurante del pueblo, hasta que el empresario Chuck Cedar trae la noticia de que está a punto de amasar un tipo de pasta diferente.</desc>
 </programme>
 <programme start="20261121132100 -0500" stop="20261121150000 -0500" channel="WC.co">
 <title lang="es">Jack y Jill</title>
@@ -2628,8 +2630,470 @@
 <title lang="es">Sing, ¡ven y canta!</title>
 <desc lang="es">Buster Moon es un koala que está al frente del que alguna vez fuera uno de los teatros más importantes de la ciudad. Él busca revivir la gloria del recinto a través del más grande concurso de canto del mundo.</desc>
 </programme>
-<programme start="20261123182000 -0500" stop="20261123205800 -0500" channel="WC.co">
+<programme start="20261123182000 -0500" stop="20261123220000 -0500" channel="WC.co">
 <title lang="es">Harry Potter y el cáliz de fuego</title>
 <desc lang="es">En su cuarto año de estudios en Hogwarts, Harry vivirá muchas aventuras. Deberá competir en un peligroso torneo, y también tendrá que enfrentar a su némesis, el malvado Lord Voldemort, quien quiere acabar con Harry de una vez por todas.</desc>
+</programme>
+<programme start="20261123220000 -0500" stop="20261123235400 -0500" channel="WC.co">
+<title lang="es">¿Qué pasó ayer? - Parte III</title>
+<desc lang="es">Tras la inesperada muerte de su padre, Alan es llevado por sus amigos Phil, Stu y Doug a un centro especializado para que mejore. Esta vez no hay boda ni fiesta de despedida ¿Qué puede ir mal?</desc>
+</programme>
+<programme start="20261123235400 -0500" stop="20261124001700 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Sibling Realignment</desc>
+</programme>
+<programme start="20261124001700 -0500" stop="20261124004100 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Bow Tie Asymmetry</desc>
+</programme>
+<programme start="20261124004100 -0500" stop="20261124010300 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Conjugal Configuration</desc>
+</programme>
+<programme start="20261124010300 -0500" stop="20261124012600 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Wedding Gift Wormhole</desc>
+</programme>
+<programme start="20261124012600 -0500" stop="20261124014800 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Procreation Calculation</desc>
+</programme>
+<programme start="20261124014800 -0500" stop="20261124020800 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Tam Turbulence</desc>
+</programme>
+<programme start="20261124020800 -0500" stop="20261124023100 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Enjoy Those Garlic Balls</desc>
+</programme>
+<programme start="20261124023100 -0500" stop="20261124025300 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">A Bag Full of Jawea</desc>
+</programme>
+<programme start="20261124025300 -0500" stop="20261124031500 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Go Get Mommy's Bra</desc>
+</programme>
+<programme start="20261124031500 -0500" stop="20261124033700 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Bad News From the Clinic?</desc>
+</programme>
+<programme start="20261124033700 -0500" stop="20261124040000 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">The Price of Healthy Gums is Eternal Vigilance</desc>
+</programme>
+<programme start="20261124040000 -0500" stop="20261124042300 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">A Kosher Slaughterhouse Out in Fontana</desc>
+</programme>
+<programme start="20261124042300 -0500" stop="20261124051300 -0500" channel="WC.co">
+<title lang="es">The Pitt</title>
+<desc lang="es">5:00 P.M.</desc>
+</programme>
+<programme start="20261124051300 -0500" stop="20261124053600 -0500" channel="WC.co">
+<title lang="es">Search party</title>
+<desc lang="es">The Night of One Hundred Candles</desc>
+</programme>
+<programme start="20261124053600 -0500" stop="20261124060000 -0500" channel="WC.co">
+<title lang="es">Search party</title>
+<desc lang="es">The Captive Dinner Guest</desc>
+</programme>
+<programme start="20261124060000 -0500" stop="20261124061300 -0500" channel="WC.co">
+<title lang="es">Hollywood one on one</title>
+</programme>
+<programme start="20261124061300 -0500" stop="20261124064700 -0500" channel="WC.co">
+<title lang="es">Cobra Kai</title>
+<desc lang="es">All In</desc>
+</programme>
+<programme start="20261124064700 -0500" stop="20261124084000 -0500" channel="WC.co">
+<title lang="es">Sing: ¡Ven y Canta!</title>
+<desc lang="es">Buster es un talentoso empresario de teatro que para salvarlo crea una competencia de canto, convirtiéndose en el evento más esperado de la ciudad.</desc>
+</programme>
+<programme start="20261124084000 -0500" stop="20261124090200 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Consummation Deviation</desc>
+</programme>
+<programme start="20261124090200 -0500" stop="20261124092500 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Citation Negation</desc>
+</programme>
+<programme start="20261124092500 -0500" stop="20261124094900 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The VCR Illumination</desc>
+</programme>
+<programme start="20261124094900 -0500" stop="20261124101300 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Frankenstein and the Horny Villagers</desc>
+</programme>
+<programme start="20261124101300 -0500" stop="20261124103800 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Yes, Monsignor</desc>
+</programme>
+<programme start="20261124103800 -0500" stop="20261124110200 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">That Salmon Under My Sweater</desc>
+</programme>
+<programme start="20261124110200 -0500" stop="20261124112500 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Last Chance to See Those Tattoos</desc>
+</programme>
+<programme start="20261124112500 -0500" stop="20261124115000 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">A Lungful of Alan</desc>
+</programme>
+<programme start="20261124115000 -0500" stop="20261124121300 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Zejdz Zmoich Wlosow (Get Off My Hair)</desc>
+</programme>
+<programme start="20261124121300 -0500" stop="20261124125200 -0500" channel="WC.co">
+<title lang="es">Cobra Kai</title>
+<desc lang="es">Playing with fire</desc>
+</programme>
+<programme start="20261124125200 -0500" stop="20261124151900 -0500" channel="WC.co">
+<title lang="es">Harry Potter y el Prisionero de Azkaban</title>
+<desc lang="es">Harry y sus amigos regresan a Hogwarts donde se ven obligados a lidiar con la verdad sobre el fugitivo Sirius Black y su relación con Harry y sus padres.</desc>
+</programme>
+<programme start="20261124151900 -0500" stop="20261124174400 -0500" channel="WC.co">
+<title lang="es">Harry Potter y la Orden del Fénix</title>
+<desc lang="es">El ministerio de magia trata de ocultar el regreso de Voldemort, mientras tanto Harry Potter y sus amigos se preparan en secreto para enfrentarlo.</desc>
+</programme>
+<programme start="20261124174400 -0500" stop="20261124193300 -0500" channel="WC.co">
+<title lang="es">Matilda</title>
+</programme>
+<programme start="20261124193300 -0500" stop="20261124220000 -0500" channel="WC.co">
+<title lang="es">Jack Reacher: Bajo la Mira</title>
+<desc lang="es">Un investigador lleva un caso en donde un francotirador entrenado por el ejército asesina cinco víctimas al azar.</desc>
+</programme>
+<programme start="20261124220000 -0500" stop="20261125001200 -0500" channel="WC.co">
+<title lang="es">Cincuenta Sombras más Oscuras</title>
+<desc lang="es">Grey busca regresar con Ana, esta vez deberá luchar contra sus demonios internos y Anastasia deberá enfrentar la ira y la envida de las mujeres previas a ella.</desc>
+</programme>
+<programme start="20261125001200 -0500" stop="20261125003300 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Planetarium Collision</desc>
+</programme>
+<programme start="20261125003300 -0500" stop="20261125005500 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Imitation Perturbation</desc>
+</programme>
+<programme start="20261125005500 -0500" stop="20261125011600 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Grant Allocation Derivation</desc>
+</programme>
+<programme start="20261125011600 -0500" stop="20261125013800 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Consummation Deviation</desc>
+</programme>
+<programme start="20261125013800 -0500" stop="20261125020000 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Citation Negation</desc>
+</programme>
+<programme start="20261125020000 -0500" stop="20261125022200 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The VCR Illumination</desc>
+</programme>
+<programme start="20261125022200 -0500" stop="20261125024500 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Frankenstein and the Horny Villagers</desc>
+</programme>
+<programme start="20261125024500 -0500" stop="20261125030600 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Yes, Monsignor</desc>
+</programme>
+<programme start="20261125030600 -0500" stop="20261125032900 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">That Salmon Under My Sweater</desc>
+</programme>
+<programme start="20261125032900 -0500" stop="20261125035100 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Last Chance to See Those Tattoos</desc>
+</programme>
+<programme start="20261125035100 -0500" stop="20261125041400 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">A Lungful of Alan</desc>
+</programme>
+<programme start="20261125041400 -0500" stop="20261125043600 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Zejdz Zmoich Wlosow (Get Off My Hair)</desc>
+</programme>
+<programme start="20261125043600 -0500" stop="20261125052500 -0500" channel="WC.co">
+<title lang="es">The Pitt</title>
+<desc lang="es">11:00 A.M.</desc>
+</programme>
+<programme start="20261125052500 -0500" stop="20261125054800 -0500" channel="WC.co">
+<title lang="es">Search party</title>
+<desc lang="es">The Mystery of the Golden Charm</desc>
+</programme>
+<programme start="20261125054800 -0500" stop="20261125060000 -0500" channel="WC.co">
+<title lang="es">Hollywood one on one</title>
+</programme>
+<programme start="20261125060000 -0500" stop="20261125062900 -0500" channel="WC.co">
+<title lang="es">Cobra Kai</title>
+<desc lang="es">Lull</desc>
+</programme>
+<programme start="20261125062900 -0500" stop="20261125070100 -0500" channel="WC.co">
+<title lang="es">Cobra Kai</title>
+<desc lang="es">Glory of Love</desc>
+</programme>
+<programme start="20261125070100 -0500" stop="20261125082700 -0500" channel="WC.co">
+<title lang="es">Matilda</title>
+</programme>
+<programme start="20261125082700 -0500" stop="20261125084700 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Meteorite Manifestation</desc>
+</programme>
+<programme start="20261125084700 -0500" stop="20261125090800 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The Donation Oscillation</desc>
+</programme>
+<programme start="20261125090800 -0500" stop="20261125093100 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">The D & D Vortex</desc>
+</programme>
+<programme start="20261125093100 -0500" stop="20261125095500 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Those Big Pink Things With Coconut</desc>
+</programme>
+<programme start="20261125095500 -0500" stop="20261125101900 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Smell the Umbrella Stand</desc>
+</programme>
+<programme start="20261125101900 -0500" stop="20261125104000 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Can You Eat Human Flesh?</desc>
+</programme>
+<programme start="20261125104000 -0500" stop="20261125110400 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Whoo-hoo, a Hernia Exam!</desc>
+</programme>
+<programme start="20261125110400 -0500" stop="20261125112800 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">It Was "Mame," Mom</desc>
+</programme>
+<programme start="20261125112800 -0500" stop="20261125115200 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">A Low Guttural Tongue-flapping Noise</desc>
+</programme>
+<programme start="20261125115200 -0500" stop="20261125123100 -0500" channel="WC.co">
+<title lang="es">Cobra Kai</title>
+<desc lang="es">Downward Spiral</desc>
+</programme>
+<programme start="20261125123100 -0500" stop="20261125145700 -0500" channel="WC.co">
+<title lang="es">Jack Reacher: Bajo la Mira</title>
+<desc lang="es">Un investigador lleva un caso en donde un francotirador entrenado por el ejército asesina cinco víctimas al azar.</desc>
+</programme>
+<programme start="20261125145700 -0500" stop="20261125165900 -0500" channel="WC.co">
+<title lang="es">El juego del crimen</title>
+</programme>
+<programme start="20261125165900 -0500" stop="20261125185500 -0500" channel="WC.co">
+<title lang="es">¿Qué pasó ayer? - Parte 3</title>
+</programme>
+<programme start="20261125185500 -0500" stop="20261125220000 -0500" channel="WC.co">
+<title lang="es">Harry Potter y la Cámara Secreta</title>
+<desc lang="es">Después de un verano horrible Harry regresa a Hogwarts para comenzar su segundo año, pero cosas extrañas están por pasar en las paredes de la escuela.</desc>
+</programme>
+<programme start="20261125220000 -0500" stop="20261126000900 -0500" channel="WC.co">
+<title lang="es">Flash</title>
+<desc lang="es">Sigue las aventuras de Barry Allen, un científico de la policía de Central City con corazón de héroe y un deseo genuino por ayudar a los demás, que, luego del asesinato de su madre cuando era un niño, fue recogido por el detective West.</desc>
+</programme>
+<programme start="20261126000900 -0500" stop="20261126003000 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">Ratificación de la polarización</desc>
+</programme>
+<programme start="20261126003000 -0500" stop="20261126005100 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">La manifestación del meteorito</desc>
+</programme>
+<programme start="20261126005100 -0500" stop="20261126011200 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">La fluctuación del donativo</desc>
+</programme>
+<programme start="20261126011200 -0500" stop="20261126013200 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">El remolino D y D</desc>
+</programme>
+<programme start="20261126013200 -0500" stop="20261126015500 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Those Big Pink Things With Coconuts</desc>
+</programme>
+<programme start="20261126015500 -0500" stop="20261126021700 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Smell the Umbrella Stand</desc>
+</programme>
+<programme start="20261126021700 -0500" stop="20261126023800 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Padres responsables</desc>
+</programme>
+<programme start="20261126023800 -0500" stop="20261126030000 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Woo-Hoo, A Hernia-Exam!</desc>
+</programme>
+<programme start="20261126030000 -0500" stop="20261126032300 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">It Was Mame, Mom</desc>
+</programme>
+<programme start="20261126032300 -0500" stop="20261126034500 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">A Low, Guttural Tongue-Flapping Noise</desc>
+</programme>
+<programme start="20261126034500 -0500" stop="20261126050000 -0500" channel="WC.co">
+<title lang="es">The Pitt</title>
+<desc lang="es">7:00 p.m.</desc>
+</programme>
+<programme start="20261126050000 -0500" stop="20261126060900 -0500" channel="WC.co">
+<title lang="es">Cobra Kai</title>
+<desc lang="es">Sin piedad</desc>
+</programme>
+<programme start="20261126060900 -0500" stop="20261126063100 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">La evaluación de la conferencia</desc>
+</programme>
+<programme start="20261126063100 -0500" stop="20261126065500 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">Acumulación de galardones</desc>
+</programme>
+<programme start="20261126065500 -0500" stop="20261126071700 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">Falta de inspiración</desc>
+</programme>
+<programme start="20261126071700 -0500" stop="20261126073600 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">La repercusión de una decisión</desc>
+</programme>
+<programme start="20261126073600 -0500" stop="20261126075900 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">El cisma del plagio</desc>
+</programme>
+<programme start="20261126075900 -0500" stop="20261126082200 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">Una conclusión maternal</desc>
+</programme>
+<programme start="20261126082200 -0500" stop="20261126084400 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">I Always Wanted a Shaved Monkey</desc>
+</programme>
+<programme start="20261126084400 -0500" stop="20261126090600 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">A Sympathetic Crotch to Cry On</desc>
+</programme>
+<programme start="20261126090600 -0500" stop="20261126093000 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">That Old Hose Bag Is My Mother</desc>
+</programme>
+<programme start="20261126093000 -0500" stop="20261126095300 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Squab, Squab, Squab, Squab, Squab</desc>
+</programme>
+<programme start="20261126095300 -0500" stop="20261126101400 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Does This Smell Funny to You?</desc>
+</programme>
+<programme start="20261126101400 -0500" stop="20261126103700 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Weekend in Bangkok With Two Olympic Gymnasts</desc>
+</programme>
+<programme start="20261126103700 -0500" stop="20261126112000 -0500" channel="WC.co">
+<title lang="es">Cobra Kai</title>
+<desc lang="es">Extreme Measures</desc>
+</programme>
+<programme start="20261126112000 -0500" stop="20261126130100 -0500" channel="WC.co">
+<title lang="es">Matilda</title>
+<desc lang="es">Matilda no es una niña corriente: inteligente y sensible, con poderes extraordinarios, debe soportar a unos padres tontos y egoístas. Cuando la niña conoce a una maestra que la valora, la Srta. Honey, su vida empieza a tener otro color.</desc>
+</programme>
+<programme start="20261126130100 -0500" stop="20261126153000 -0500" channel="WC.co">
+<title lang="es">The Karate Kid</title>
+<desc lang="es">La historia de Dre, un joven que se muda a China con su madre. Cuando un matón empieza a molestarlo, el chico encontrará a Mr. Han, un hombre que se ofrece a enseñarle artes marciales para defenderse.</desc>
+</programme>
+<programme start="20261126153000 -0500" stop="20261126182200 -0500" channel="WC.co">
+<title lang="es">Harry Potter y la piedra filosofal</title>
+<desc lang="es">En su undécimo cumpleaños, el pequeño Harry Potter, huérfano criado por sus despiadados tíos, recibe un peculiar regalo: la invitación a estudiar en Hogwarts, una prestigiosa escuela de hechicería.</desc>
+</programme>
+<programme start="20261126182200 -0500" stop="20261126210000 -0500" channel="WC.co">
+<title lang="es">The Flash</title>
+<desc lang="es">Sigue las aventuras de Barry Allen, un científico de la policía de Central City con corazón de héroe y un deseo genuino por ayudar a los demás, que, luego del asesinato de su madre cuando era un niño, fue recogido por el detective West.</desc>
+</programme>
+<programme start="20261126210000 -0500" stop="20261126230100 -0500" channel="WC.co">
+<title lang="es">Barbie</title>
+<desc lang="es">Barbie vive en Barbie Land donde todo es ideal y lleno de música y color. Sin embargo, cuando comienza a plantearse cuestiones incómodas, decide conocer el mundo real. El CEO de Mattel hará todo lo posible para impedirlo.</desc>
+</programme>
+<programme start="20261126230100 -0500" stop="20261126232300 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">La evaluación de la conferencia</desc>
+</programme>
+<programme start="20261126232300 -0500" stop="20261126234500 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">Acumulación de galardones</desc>
+</programme>
+<programme start="20261126234500 -0500" stop="20261127000700 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">Falta de inspiración</desc>
+</programme>
+<programme start="20261127000700 -0500" stop="20261127002800 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">La repercusión de una decisión</desc>
+</programme>
+<programme start="20261127002800 -0500" stop="20261127005000 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">El cisma del plagio</desc>
+</programme>
+<programme start="20261127005000 -0500" stop="20261127011000 -0500" channel="WC.co">
+<title lang="es">The Big Bang Theory</title>
+<desc lang="es">Una conclusión maternal</desc>
+</programme>
+<programme start="20261127011000 -0500" stop="20261127013300 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">I Always Wanted a Shaved Monkey</desc>
+</programme>
+<programme start="20261127013300 -0500" stop="20261127015500 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">A Sympathetic Crotch to Cry On</desc>
+</programme>
+<programme start="20261127015500 -0500" stop="20261127021700 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">That Old Hose Bag Is My Mother</desc>
+</programme>
+<programme start="20261127021700 -0500" stop="20261127023700 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Squab, Squab, Squab, Squab, Squab</desc>
+</programme>
+<programme start="20261127023700 -0500" stop="20261127030000 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Does This Smell Funny to You?</desc>
+</programme>
+<programme start="20261127030000 -0500" stop="20261127032300 -0500" channel="WC.co">
+<title lang="es">Two and a Half Men</title>
+<desc lang="es">Weekend in Bangkok With Two Olympic Gymnasts</desc>
+</programme>
+<programme start="20261127032300 -0500" stop="20261127050000 -0500" channel="WC.co">
+<title lang="es">The Pitt</title>
+<desc lang="es">8:00 P.M.</desc>
+</programme>
+<programme start="20261127050000 -0500" stop="20261127062300 -0500" channel="WC.co">
+<title lang="es">Cobra Kai</title>
+<desc lang="es">¿La herencia es más fuerte?</desc>
+</programme>
+<programme start="20261127062300 -0500" stop="20261127070100 -0500" channel="WC.co">
+<title lang="es">Cobra Kai</title>
+<desc lang="es">Ouroboros</desc>
+</programme>
+<programme start="20261127070100 -0500" stop="20261127093000 -0500" channel="WC.co">
+<title lang="es">The Karate Kid</title>
+<desc lang="es">La historia de Dre, un joven que se muda a China con su madre. Cuando un matón empieza a molestarlo, el chico encontrará a Mr. Han, un hombre que se ofrece a enseñarle artes marciales para defenderse.</desc>
+</programme>
+<programme start="20261127093000 -0500" stop="20261127112500 -0500" channel="WC.co">
+<title lang="es">Pan</title>
+<desc lang="es">Peter es un huérfano de doce años que, luego de ser raptado junto a sus compañeros por piratas, llega a un mágico lugar lleno de guerreros, hadas y sirenas llamado "Nunca Jamás". Con sus amigos, intentará salvarlo del pirata Barba Negra.</desc>
+</programme>
+<programme start="20261127112500 -0500" stop="20261127141500 -0500" channel="WC.co">
+<title lang="es">Harry Potter y la piedra filosofal</title>
+<desc lang="es">En su undécimo cumpleaños, el pequeño Harry Potter, huérfano criado por sus despiadados tíos, recibe un peculiar regalo: la invitación a estudiar en Hogwarts, una prestigiosa escuela de hechicería.</desc>
+</programme>
+<programme start="20261127141500 -0500" stop="20261127170300 -0500" channel="WC.co">
+<title lang="es">Harry Potter y la cámara secreta (Versión Extendida)</title>
+<desc lang="es">Harry ya quiere abandonar la casa de sus tíos, pero inesperadamente se presenta Dobby, un elfo doméstico que le anuncia que correrá un gran peligro si vuelve a Hogwarts. La tranquilidad de Harry desaparecerá cuando llegué a la escuela.</desc>
+</programme>
+<programme start="20261127170300 -0500" channel="WC.co">
+<title lang="es">Miss Simpatía</title>
+<desc lang="es">Un asesino amenaza con teñir de sangre el certamen de Miss América, y el FBI decide infiltrar un agente encubierto: Gracie Hart, quien tendrá menos de 48 horas para convertirse en una delicada concursante siendo todo lo contrario.</desc>
 </programme>
 </tv>
