@@ -4,512 +4,1411 @@
     <display-name lang="es">Warner Channel</display-name>
    <icon src="https://static.wikia.nocookie.net/logopedia/images/a/a3/Warner_Channel_Logo_negro_2026.png/revision/latest?cb=20260408220927&amp;path-prefix=es"/>
 </channel>
-<programme start="20261130235900 -0500" stop="20261201002300 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 1 Episodio 17 - The Tangerine Factor</desc>
-</programme>
-<programme start="20261201002300 -0500" stop="20261201004600 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 1 - The Bad Fish Paradigm</desc>
-</programme>
-<programme start="20261201004600 -0500" stop="20261201010900 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 2 - The Codpiece Topology</desc>
-</programme>
-<programme start="20261201010900 -0500" stop="20261201013100 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 3 - The Barbarian Sublimination</desc>
-</programme>
-<programme start="20261201013100 -0500" stop="20261201015200 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 3 Episodio 20 - Always a Bridesmaid Never a Burro</desc>
-</programme>
-<programme start="20261201015200 -0500" stop="20261201021500 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 3 Episodio 21 - And the Plot Moistens</desc>
-</programme>
-<programme start="20261201021500 -0500" stop="20261201023900 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 3 Episodio 22 - Mi primer amor</desc>
-</programme>
-<programme start="20261201023900 -0500" stop="20261201030000 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 3 Episodio 23 - Arguments for the Quickie</desc>
-</programme>
-<programme start="20261201030000 -0500" stop="20261201032300 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 3 Episodio 24 - That Pistol-packin' Hermaphrodite</desc>
-</programme>
-<programme start="20261201032300 -0500" stop="20261201034700 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 1 - Working for Caligula</desc>
-</programme>
-<programme start="20261201034700 -0500" stop="20261201043000 -0500" channel="WC.co">
-<title lang="es">All American</title>
-</programme>
-<programme start="20261201043000 -0500" stop="20261201061500 -0500" channel="WC.co">
-<title lang="es">Cobra Kai</title>
-<desc lang="es">Temporada 3 Episodio 7 - Obstáculos</desc>
-</programme>
-<programme start="20261201061500 -0500" stop="20261201063400 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 7 - La polarización de la piñata de los pantys</desc>
-</programme>
-<programme start="20261201063400 -0500" stop="20261201065700 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 8 - The Lizard-Spock Expansion</desc>
-</programme>
-<programme start="20261201065700 -0500" stop="20261201071900 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 9 - The White Asparagus Triangulation</desc>
-</programme>
-<programme start="20261201071900 -0500" stop="20261201074000 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 10 - The Vartabedian Conundrum</desc>
-</programme>
-<programme start="20261201074000 -0500" stop="20261201080300 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 11 - The Bath Item Gift Hypothesis</desc>
-</programme>
-<programme start="20261201080300 -0500" stop="20261201082700 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-</programme>
-<programme start="20261201082700 -0500" stop="20261201085100 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 2 - Who's Vod Kanockers?</desc>
-</programme>
-<programme start="20261201085100 -0500" stop="20261201091200 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 3 - The Sea Is a Harsh Mistress</desc>
-</programme>
-<programme start="20261201091200 -0500" stop="20261201093400 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 4 - A Pot-Smoking Monkey</desc>
-</programme>
-<programme start="20261201093400 -0500" stop="20261201095800 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 5 - A Live Woman of Proven Fertility</desc>
-</programme>
-<programme start="20261201095800 -0500" stop="20261201102200 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 6 - Apologies For The Frivolity</desc>
-</programme>
-<programme start="20261201102200 -0500" stop="20261201104600 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 7 - Repeated Blows to His Unformed Head</desc>
-</programme>
-<programme start="20261201104600 -0500" stop="20261201112500 -0500" channel="WC.co">
-<title lang="es">Cobra Kai</title>
-<desc lang="es">Temporada 5 Episodio 8 - Taikai</desc>
-</programme>
-<programme start="20261201112500 -0500" stop="20261201133200 -0500" channel="WC.co">
-<title lang="es">Black Adam</title>
-<desc lang="es">Black Adam es liberado de su tumba casi cinco mil años después de haber sido encarcelado y recibir sus poderes de los antiguos dioses. Ahora está listo para desatar su forma única de justicia en el mundo.</desc>
-</programme>
-<programme start="20261201133200 -0500" stop="20261201155800 -0500" channel="WC.co">
-<title lang="es">El Hombre Araña 3</title>
-<desc lang="es">Peter parece haber conseguido un equilibrio entre su relación con Mary Jane y sus responsabilidades como súperhéroe. Pero una tormenta amenaza en el horizonte: su traje cambia de repente, volviéndose negro y mejorando sus poderes.</desc>
-</programme>
-<programme start="20261201155800 -0500" stop="20261201183500 -0500" channel="WC.co">
-<title lang="es">Minority Report: sentencia previa</title>
-<desc lang="es">En el año 2054, el crimen ha sido erradicado en Washington. El futuro se puede predecir, y los culpables son condenados antes de que cometan su delito. Hasta que el jefe es relacionado en un crimen.</desc>
-</programme>
-<programme start="20261201183500 -0500" stop="20261201205700 -0500" channel="WC.co">
-<title lang="es">El Plan Perfecto</title>
-<desc lang="es">Durante un asalto a un banco de Manhattan, un rudo policía y un inteligente ladrón se enfrentan en el clásico juego del gato y el ratón, en medio del cual se encuentran los rehenes.</desc>
-</programme>
-<programme start="20261201205700 -0500" stop="20261201230000 -0500" channel="WC.co">
-<title lang="es">Terremoto: la falla de San Andrés</title>
-<desc lang="es">La falla de San Andrés acaba cediendo ante las temibles fuerzas telúricas y desencadena un terremoto de magnitud nueve en California. Ray y su ex esposa Emma viajarán a San Francisco para salvar a su única hija, Blake.</desc>
-</programme>
-<programme start="20261201230000 -0500" stop="20261201232300 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 6 - The Cooper-Nowitzki Theorem</desc>
-</programme>
-<programme start="20261201232300 -0500" stop="20261201234700 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 7 - The Panty Piñata Polarization</desc>
-</programme>
-<programme start="20261201234700 -0500" stop="20261202000900 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 8 - The Lizard-Spock Expansion</desc>
-</programme>
-<programme start="20261202000900 -0500" stop="20261202003200 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 9 - The White Asparagus Triangulation</desc>
-</programme>
-<programme start="20261202003200 -0500" stop="20261202005500 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 10 - The Vartabedian Conundrum</desc>
-</programme>
-<programme start="20261202005500 -0500" stop="20261202011700 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 11 - The Bath Item Gift Hypothesis</desc>
-</programme>
-<programme start="20261202011700 -0500" stop="20261202014100 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 2 - Who's Vod Kanockers?</desc>
-</programme>
-<programme start="20261202014100 -0500" stop="20261202020400 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 3 - The Sea Is a Harsh Mistress</desc>
-</programme>
-<programme start="20261202020400 -0500" stop="20261202022600 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 4 - A Pot-Smoking Monkey</desc>
-</programme>
-<programme start="20261202022600 -0500" stop="20261202024900 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 5 - A Live Woman of Proven Fertility</desc>
-</programme>
-<programme start="20261202024900 -0500" stop="20261202031100 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 6 - Apologies for the Frivolity</desc>
-</programme>
-<programme start="20261202031100 -0500" stop="20261202033400 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 7 - Repeated Blows to His Unformed Head</desc>
-</programme>
-<programme start="20261202033400 -0500" stop="20261202041800 -0500" channel="WC.co">
-<title lang="es">Cobra Kai</title>
-<desc lang="es">Temporada 3 Episodio 8 - Black Out</desc>
-</programme>
-<programme start="20261202041800 -0500" stop="20261202044800 -0500" channel="WC.co">
-<title lang="es">Cobra Kai</title>
-<desc lang="es">Temporada 3 Episodio 9 - Feel the Night</desc>
-</programme>
-<programme start="20261202044800 -0500" stop="20261202045600 -0500" channel="WC.co">
-<title lang="es">Hollywood One on One</title>
-</programme>
-<programme start="20261202045600 -0500" stop="20261202050000 -0500" channel="WC.co">
-<title lang="es">Buzz</title>
-</programme>
-<programme start="20261202050000 -0500" stop="20261202062500 -0500" channel="WC.co">
-<title lang="es">Cobra Kai</title>
-<desc lang="es">Temporada 4 Episodio 2 - Primero estar de pie</desc>
-</programme>
-<programme start="20261202062500 -0500" stop="20261202064700 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 12 - The Killer Robot Instability</desc>
-</programme>
-<programme start="20261202064700 -0500" stop="20261202070800 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 13 - The Friendship Algorithm</desc>
-</programme>
-<programme start="20261202070800 -0500" stop="20261202073200 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 14 - The Financial Permeability</desc>
-</programme>
-<programme start="20261202073200 -0500" stop="20261202075500 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 15 - The Maternal Capacitance</desc>
-</programme>
-<programme start="20261202075500 -0500" stop="20261202081700 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 16 - The Cushion Saturation</desc>
-</programme>
-<programme start="20261202081700 -0500" stop="20261202083800 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 17 - The Terminator Decoupling</desc>
-</programme>
-<programme start="20261202083800 -0500" stop="20261202090200 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 8 - Release the Dogs</desc>
-</programme>
-<programme start="20261202090200 -0500" stop="20261202092600 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 9 - Corey's Been Dead for an Hour</desc>
-</programme>
-<programme start="20261202092600 -0500" stop="20261202095100 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 10 - Kissing Abraham Lincoln</desc>
-</programme>
-<programme start="20261202095100 -0500" stop="20261202101300 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 11 - Walnuts and Demerol</desc>
-</programme>
-<programme start="20261202101300 -0500" stop="20261202103500 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 12 - Castrating Sheep in Montana</desc>
-</programme>
-<programme start="20261202103500 -0500" stop="20261202105900 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 13 - Don't Worry, Speed Racer</desc>
-</programme>
-<programme start="20261202105900 -0500" stop="20261202113800 -0500" channel="WC.co">
-<title lang="es">Cobra Kai</title>
-<desc lang="es">Temporada 5 Episodio 9 - Survivors</desc>
-</programme>
-<programme start="20261202113800 -0500" stop="20261202133800 -0500" channel="WC.co">
-<title lang="es">Charlie y la fábrica de chocolate</title>
-<desc lang="es">Charlie Bucket, un niño muy bueno de una familia muy pobre, gana un concurso para disfrutar de una visita de un día a la gigantesca fábrica de chocolate del excéntrico Willy Wonka y su equipo de Oompa-Loompas, junto con otros cuatro niños.</desc>
-</programme>
-<programme start="20261202133800 -0500" stop="20261202155700 -0500" channel="WC.co">
-<title lang="es">El plan perfecto</title>
-<desc lang="es">Durante un asalto a un banco de Manhattan, un rudo policía y un inteligente ladrón se enfrentan en el clásico juego del gato y el ratón, en medio del cual se encuentran los rehenes.</desc>
-</programme>
-<programme start="20261202155700 -0500" stop="20261202182600 -0500" channel="WC.co">
-<title lang="es">El hombre de acero</title>
-<desc lang="es">Transportado a la Tierra hace años desde Krypton, Clark ha crecido en una granja de Kansas. Criado con los valores de sus padres adoptivos, descubre que tiene grandes poderes que le exigirán grandes responsabilidades.</desc>
-</programme>
-<programme start="20261202182600 -0500" stop="20261202210000 -0500" channel="WC.co">
-<title lang="es">El Hombre Araña 3</title>
-<desc lang="es">Peter parece haber conseguido un equilibrio entre su relación con Mary Jane y sus responsabilidades como súperhéroe. Pero una tormenta amenaza en el horizonte: su traje cambia de repente, volviéndose negro y mejorando sus poderes.</desc>
-</programme>
-<programme start="20261202210000 -0500" stop="20261202224600 -0500" channel="WC.co">
-<title lang="es">Kung Fu Panda 3</title>
-<desc lang="es">Cuando Po se reencuentra con su padre perdido, ambos emprenden un viaje a un paraíso secreto. Sin embargo, Po tiene una nueva misión: el villano Kai ha empezado a atacar a los maestros Kung Fu para quedarse con sus poderes.</desc>
-</programme>
-<programme start="20261202224600 -0500" stop="20261202230900 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 12 - The Killer Robot Instability</desc>
-</programme>
-<programme start="20261202230900 -0500" stop="20261202233200 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 13 - The Friendship Algorithm</desc>
-</programme>
-<programme start="20261202233200 -0500" stop="20261202235600 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 14 - The Financial Permeability</desc>
-</programme>
-<programme start="20261202235600 -0500" stop="20261203001700 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 15 - The Maternal Capacitance</desc>
-</programme>
-<programme start="20261203001700 -0500" stop="20261203003800 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 16 - The Cushion Saturation</desc>
-</programme>
-<programme start="20261203003800 -0500" stop="20261203010100 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 17 - The Terminator Decoupling</desc>
-</programme>
-<programme start="20261203010100 -0500" stop="20261203012400 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 8 - Release the Dogs</desc>
-</programme>
-<programme start="20261203012400 -0500" stop="20261203014600 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 9 - Corey's Been Dead for an Hour</desc>
-</programme>
-<programme start="20261203014600 -0500" stop="20261203020900 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 10 - Kissing Abraham Lincoln</desc>
-</programme>
-<programme start="20261203020900 -0500" stop="20261203023100 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 11 - Walnuts and Demerol</desc>
-</programme>
-<programme start="20261203023100 -0500" stop="20261203025500 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 12 - Castrating Sheep in Montana</desc>
-</programme>
-<programme start="20261203025500 -0500" stop="20261203031700 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 13 - Don't Worry, Speed Racer</desc>
-</programme>
-<programme start="20261203031700 -0500" stop="20261203050000 -0500" channel="WC.co">
-<title lang="es">Cobra Kai</title>
-<desc lang="es">Temporada 4 Episodio 1 - ¡Comencemos!</desc>
-</programme>
-<programme start="20261203050000 -0500" stop="20261203061400 -0500" channel="WC.co">
-<title lang="es">Cobra Kai</title>
-<desc lang="es">Temporada 4 Episodio 4 - Bicephaly</desc>
-</programme>
-<programme start="20261203061400 -0500" stop="20261203082200 -0500" channel="WC.co">
-<title lang="es">El Hombre Araña 3</title>
-<desc lang="es">Peter parece haber conseguido un equilibrio entre su relación con Mary Jane y sus responsabilidades como súperhéroe. Pero una tormenta amenaza en el horizonte: su traje cambia de repente, volviéndose negro y mejorando sus poderes.</desc>
-</programme>
-<programme start="20261203082200 -0500" stop="20261203084300 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 18 - The Work Song Nanocluster</desc>
-</programme>
-<programme start="20261203084300 -0500" stop="20261203090500 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 19 - The Dead Hooker Juxtaposition</desc>
-</programme>
-<programme start="20261203090500 -0500" stop="20261203092700 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 20 - The Hofstadter Isotope</desc>
-</programme>
-<programme start="20261203092700 -0500" stop="20261203095100 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 21 - The Vegas Renormalization</desc>
-</programme>
-<programme start="20261203095100 -0500" stop="20261203100900 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 22 - La turbulencia de la materia secreta</desc>
-</programme>
-<programme start="20261203100900 -0500" stop="20261203103300 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 23 - The Monopolar Expedition</desc>
-</programme>
-<programme start="20261203103300 -0500" stop="20261203105700 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 14 - That's Summer Sausage, Not Salami</desc>
-</programme>
-<programme start="20261203105700 -0500" stop="20261203112100 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 15 - My Damn Stalker</desc>
-</programme>
-<programme start="20261203112100 -0500" stop="20261203114200 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 16 - Young People Have Phlegm Too</desc>
-</programme>
-<programme start="20261203114200 -0500" stop="20261203120500 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 17 - I Merely Slept With a Commie</desc>
-</programme>
-<programme start="20261203120500 -0500" stop="20261203122900 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 18 - It Never Rains in Hooterville</desc>
-</programme>
-<programme start="20261203122900 -0500" stop="20261203125300 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 19 - Smooth as a Ken Doll</desc>
-</programme>
-<programme start="20261203125300 -0500" stop="20261203134200 -0500" channel="WC.co">
-<title lang="es">Cobra Kai</title>
-<desc lang="es">Temporada 5 Episodio 10 - Head of the Snake</desc>
-</programme>
-<programme start="20261203134200 -0500" stop="20261203151300 -0500" channel="WC.co">
-<title lang="es">Madagascar</title>
-<desc lang="es">Alex, Marty, Merman y Gloria, un grupo de animales que hasta ahora han vivido felices en un zoológico, deciden escaparse y explorar el mundo desconocido, sin imaginar dónde acabará su aventura.</desc>
-</programme>
-<programme start="20261203151300 -0500" stop="20261203170900 -0500" channel="WC.co">
-<title lang="es">Un jefe en pañales 2: Negocios de familia</title>
-<desc lang="es">Los hermanos Templeton se han convertido en adultos y se han alejado el uno del otro, pero un nuevo jefe bebé con un enfoque de vanguardia está a punto de unirlos nuevamente e inspirar un nuevo negocio familiar.</desc>
-</programme>
-<programme start="20261203170900 -0500" stop="20261203185800 -0500" channel="WC.co">
-<title lang="es">Kung Fu Panda 3</title>
-<desc lang="es">Cuando Po se reencuentra con su padre perdido, ambos emprenden un viaje a un paraíso secreto. Sin embargo, Po tiene una nueva misión: el villano Kai ha empezado a atacar a los maestros Kung Fu para quedarse con sus poderes.</desc>
-</programme>
-<programme start="20261203185800 -0500" stop="20261203210000 -0500" channel="WC.co">
-<title lang="es">Terremoto: La falla de San Andrés</title>
-<desc lang="es">La falla de San Andrés acaba cediendo ante las temibles fuerzas telúricas y desencadena un terremoto de magnitud nueve en California. Ray y su ex esposa Emma viajarán a San Francisco para salvar a su única hija, Blake.</desc>
-</programme>
-<programme start="20261203210000 -0500" stop="20261203232100 -0500" channel="WC.co">
-<title lang="es">Un sueño posible</title>
-<desc lang="es">Michael Oher es un joven afroamericano sin hogar, que encuentra ayuda y cobijo de una familia dispuesta a prestarle el apoyo necesario para que pueda desarrollar todo su potencial, tanto en el deporte como en la vida.</desc>
-</programme>
-<programme start="20261203232100 -0500" stop="20261203234100 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 18 - The Work Song Nanocluster</desc>
-</programme>
-<programme start="20261203234100 -0500" stop="20261204000400 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 19 - The Dead Hooker Juxtaposition</desc>
-</programme>
-<programme start="20261204000400 -0500" stop="20261204002600 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 20 - The Hofstadter Isotope</desc>
-</programme>
-<programme start="20261204002600 -0500" stop="20261204004900 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 21 - The Vegas Renormalization</desc>
-</programme>
-<programme start="20261204004900 -0500" stop="20261204010700 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 22 - La turbulencia de la materia secreta</desc>
-</programme>
-<programme start="20261204010700 -0500" stop="20261204013000 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 2 Episodio 23 - The Monopolar Expedition</desc>
-</programme>
-<programme start="20261204013000 -0500" stop="20261204015300 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 14 - That's Summer Sausage, Not Salami</desc>
-</programme>
-<programme start="20261204015300 -0500" stop="20261204021600 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 15 - My Damn Stalker</desc>
-</programme>
-<programme start="20261204021600 -0500" stop="20261204023800 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 16 - Young People Have Phlegm Too</desc>
-</programme>
-<programme start="20261204023800 -0500" stop="20261204030200 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 17 - I Merely Slept With a Commie</desc>
-</programme>
-<programme start="20261204030200 -0500" stop="20261204032500 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 18 - It Never Rains in Hooterville</desc>
-</programme>
-<programme start="20261204032500 -0500" stop="20261204034600 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 19 - Smooth as a Ken Doll</desc>
-</programme>
-<programme start="20261204034600 -0500" stop="20261204050000 -0500" channel="WC.co">
-<title lang="es">All American</title>
-<desc lang="es">Temporada 6 Episodio 6 - Connection</desc>
-</programme>
-<programme start="20261204050000 -0500" stop="20261204060500 -0500" channel="WC.co">
-<title lang="es">Cobra Kai</title>
-<desc lang="es">Temporada 4 Episodio 6 - Las patadas consiguen damas</desc>
-</programme>
-<programme start="20261204060500 -0500" stop="20261204062200 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 3 Episodio 3 - The Gothowitz Deviation</desc>
-</programme>
-<programme start="20261204062200 -0500" stop="20261204064200 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 3 Episodio 4 - The Pirate Solution</desc>
-</programme>
-<programme start="20261204064200 -0500" stop="20261204070400 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 3 Episodio 5 - The Creepy Candy Coating Corollary</desc>
-</programme>
-<programme start="20261204070400 -0500" stop="20261204072600 -0500" channel="WC.co">
-<title lang="es">The Big Bang Theory</title>
-<desc lang="es">Temporada 3 Episodio 6 - The Cornhusker Vortex</desc>
-</programme>
-<programme start="20261204072600 -0500" stop="20261204075100 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 20 - Aunt Myra Doesn't Pee a Lot</desc>
-</programme>
-<programme start="20261204075100 -0500" stop="20261204081200 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 21 - Tucked, Taped and Gorgeous</desc>
-</programme>
-<programme start="20261204081200 -0500" stop="20261204083500 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 22 - Mr. McGlue's Feedbag</desc>
-</programme>
-<programme start="20261204083500 -0500" stop="20261204085900 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 23 - Adoptando chicas</desc>
-</programme>
-<programme start="20261204085900 -0500" stop="20261204092200 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 4 Episodio 24 - Chicas y helado</desc>
-</programme>
-<programme start="20261204092200 -0500" stop="20261204094400 -0500" channel="WC.co">
-<title lang="es">Two and a Half Men</title>
-<desc lang="es">Temporada 5 Episodio 1 - Aves grandes, arañas y mamá</desc>
-</programme>
-<programme start="20261204094400 -0500" stop="20261204101500 -0500" channel="WC.co">
-<title lang="es">Cobra Kai</title>
-<desc lang="es">Temporada 1 Episodio 1 - As degenerado</desc>
-</programme>
-<programme start="20261204101500 -0500" stop="20261204121300 -0500" channel="WC.co">
-<title lang="es">Un jefe en pañales 2: Negocios de familia</title>
-<desc lang="es">Los hermanos Templeton se han convertido en adultos y se han alejado el uno del otro, pero un nuevo jefe bebé con un enfoque de vanguardia está a punto de unirlos nuevamente e inspirar un nuevo negocio familiar.</desc>
-</programme>
-<programme start="20261204121300 -0500" stop="20261204134400 -0500" channel="WC.co">
-<title lang="es">Madagascar</title>
-<desc lang="es">Alex, Marty, Merman y Gloria, un grupo de animales que hasta ahora han vivido felices en un zoológico, deciden escaparse y explorar el mundo desconocido, sin imaginar dónde acabará su aventura.</desc>
-</programme>
-<programme start="20261204134400 -0500" stop="20261204151300 -0500" channel="WC.co">
-<title lang="es">Madagascar 2: Escape a África</title>
-<desc lang="es">Esta vez, en un avión comandado por los pingüinos, los animales llegan por accidente a África. Allí, Alex, Marty, Melman y los demás se encontrarán con sus raíces, las cuales lejos están de la selva de asfalto.</desc>
-</programme>
-<programme start="20261204151300 -0500" stop="20261204164800 -0500" channel="WC.co">
-<title lang="es">Madagascar 3: Los fugitivos</title>
-<desc lang="es">Alex, Marty, Melman y Gloria están decididos a regresar como sea al Zoo de Central Park en Nueva York. Tras abandonar África, toman un desvío y emergen, literalmente, en Europa.</desc>
-</programme>
-<programme start="20261204164800 -0500" stop="20261204191400 -0500" channel="WC.co">
-<title lang="es">Un sueño posible</title>
-<desc lang="es">Michael Oher es un joven afroamericano sin hogar, que encuentra ayuda y cobijo de una familia dispuesta a prestarle el apoyo necesario para que pueda desarrollar todo su potencial, tanto en el deporte como en la vida.</desc>
-</programme>
+  <programme start="20261130235900 -0500" stop="20261201002300 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Tangerine Factor</desc>
+  </programme>
+  <programme start="20261201002300 -0500" stop="20261201004600 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Bad Fish Paradigm</desc>
+  </programme>
+  <programme start="20261201004600 -0500" stop="20261201010900 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Codpiece Topology</desc>
+  </programme>
+  <programme start="20261201010900 -0500" stop="20261201013100 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Barbarian Sublimination</desc>
+  </programme>
+  <programme start="20261201013100 -0500" stop="20261201015200 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Always a Bridesmaid Never a Burro</desc>
+  </programme>
+  <programme start="20261201015200 -0500" stop="20261201021500 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">And the Plot Moistens</desc>
+  </programme>
+  <programme start="20261201021500 -0500" stop="20261201023900 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Mi primer amor</desc>
+  </programme>
+  <programme start="20261201023900 -0500" stop="20261201030000 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Arguments for the Quickie</desc>
+  </programme>
+  <programme start="20261201030000 -0500" stop="20261201032300 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">That Pistol-packin' Hermaphrodite</desc>
+  </programme>
+  <programme start="20261201032300 -0500" stop="20261201034700 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Working for Caligula</desc>
+  </programme>
+  <programme start="20261201034700 -0500" stop="20261201043000 -0500" channel="WC.co">
+    <title lang="es">All American</title>
+  </programme>
+  <programme start="20261201043000 -0500" stop="20261201061500 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Obstáculos</desc>
+  </programme>
+  <programme start="20261201061500 -0500" stop="20261201063400 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">La polarización de la piñata de los pantys</desc>
+  </programme>
+  <programme start="20261201063400 -0500" stop="20261201065700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Lizard-Spock Expansion</desc>
+  </programme>
+  <programme start="20261201065700 -0500" stop="20261201071900 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The White Asparagus Triangulation</desc>
+  </programme>
+  <programme start="20261201071900 -0500" stop="20261201074000 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Vartabedian Conundrum</desc>
+  </programme>
+  <programme start="20261201074000 -0500" stop="20261201080300 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Bath Item Gift Hypothesis</desc>
+  </programme>
+  <programme start="20261201080300 -0500" stop="20261201082700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+  </programme>
+  <programme start="20261201082700 -0500" stop="20261201085100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Who's Vod Kanockers?</desc>
+  </programme>
+  <programme start="20261201085100 -0500" stop="20261201091200 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">The Sea Is a Harsh Mistress</desc>
+  </programme>
+  <programme start="20261201091200 -0500" stop="20261201093400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">A Pot-Smoking Monkey</desc>
+  </programme>
+  <programme start="20261201093400 -0500" stop="20261201095800 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">A Live Woman of Proven Fertility</desc>
+  </programme>
+  <programme start="20261201095800 -0500" stop="20261201102200 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Apologies For The Frivolity</desc>
+  </programme>
+  <programme start="20261201102200 -0500" stop="20261201104600 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Repeated Blows to His Unformed Head</desc>
+  </programme>
+  <programme start="20261201104600 -0500" stop="20261201112500 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Taikai</desc>
+  </programme>
+  <programme start="20261201112500 -0500" stop="20261201133200 -0500" channel="WC.co">
+    <title lang="es">Black Adam</title>
+    <desc lang="es">Black Adam es liberado de su tumba casi cinco mil años después de haber sido encarcelado y recibir sus poderes de los antiguos dioses. Ahora está listo para desatar su forma única de justicia en el mundo.</desc>
+  </programme>
+  <programme start="20261201133200 -0500" stop="20261201155800 -0500" channel="WC.co">
+    <title lang="es">El Hombre Araña 3</title>
+    <desc lang="es">Peter parece haber conseguido un equilibrio entre su relación con Mary Jane y sus responsabilidades como súperhéroe. Pero una tormenta amenaza en el horizonte: su traje cambia de repente, volviéndose negro y mejorando sus poderes.</desc>
+  </programme>
+  <programme start="20261201155800 -0500" stop="20261201183500 -0500" channel="WC.co">
+    <title lang="es">Minority Report: sentencia previa</title>
+    <desc lang="es">En el año 2054, el crimen ha sido erradicado en Washington. El futuro se puede predecir, y los culpables son condenados antes de que cometan su delito. Hasta que el jefe es relacionado en un crimen.</desc>
+  </programme>
+  <programme start="20261201183500 -0500" stop="20261201205700 -0500" channel="WC.co">
+    <title lang="es">El Plan Perfecto</title>
+    <desc lang="es">Durante un asalto a un banco de Manhattan, un rudo policía y un inteligente ladrón se enfrentan en el clásico juego del gato y el ratón, en medio del cual se encuentran los rehenes.</desc>
+  </programme>
+  <programme start="20261201205700 -0500" stop="20261201230000 -0500" channel="WC.co">
+    <title lang="es">Terremoto: la falla de San Andrés</title>
+    <desc lang="es">La falla de San Andrés acaba cediendo ante las temibles fuerzas telúricas y desencadena un terremoto de magnitud nueve en California. Ray y su ex esposa Emma viajarán a San Francisco para salvar a su única hija, Blake.</desc>
+  </programme>
+  <programme start="20261201230000 -0500" stop="20261201232300 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Cooper-Nowitzki Theorem</desc>
+  </programme>
+  <programme start="20261201232300 -0500" stop="20261201234700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Panty Piñata Polarization</desc>
+  </programme>
+  <programme start="20261201234700 -0500" stop="20261202000900 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Lizard-Spock Expansion</desc>
+  </programme>
+  <programme start="20261202000900 -0500" stop="20261202003200 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The White Asparagus Triangulation</desc>
+  </programme>
+  <programme start="20261202003200 -0500" stop="20261202005500 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Vartabedian Conundrum</desc>
+  </programme>
+  <programme start="20261202005500 -0500" stop="20261202011700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Bath Item Gift Hypothesis</desc>
+  </programme>
+  <programme start="20261202011700 -0500" stop="20261202014100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Who's Vod Kanockers?</desc>
+  </programme>
+  <programme start="20261202014100 -0500" stop="20261202020400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">The Sea Is a Harsh Mistress</desc>
+  </programme>
+  <programme start="20261202020400 -0500" stop="20261202022600 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">A Pot-Smoking Monkey</desc>
+  </programme>
+  <programme start="20261202022600 -0500" stop="20261202024900 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">A Live Woman of Proven Fertility</desc>
+  </programme>
+  <programme start="20261202024900 -0500" stop="20261202031100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Apologies for the Frivolity</desc>
+  </programme>
+  <programme start="20261202031100 -0500" stop="20261202033400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Repeated Blows to His Unformed Head</desc>
+  </programme>
+  <programme start="20261202033400 -0500" stop="20261202041800 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Black Out</desc>
+  </programme>
+  <programme start="20261202041800 -0500" stop="20261202044800 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Feel the Night</desc>
+  </programme>
+  <programme start="20261202044800 -0500" stop="20261202045600 -0500" channel="WC.co">
+    <title lang="es">Hollywood One on One</title>
+  </programme>
+  <programme start="20261202045600 -0500" stop="20261202050000 -0500" channel="WC.co">
+    <title lang="es">Buzz</title>
+  </programme>
+  <programme start="20261202050000 -0500" stop="20261202062500 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Primero estar de pie</desc>
+  </programme>
+  <programme start="20261202062500 -0500" stop="20261202064700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Killer Robot Instability</desc>
+  </programme>
+  <programme start="20261202064700 -0500" stop="20261202070800 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Friendship Algorithm</desc>
+  </programme>
+  <programme start="20261202070800 -0500" stop="20261202073200 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Financial Permeability</desc>
+  </programme>
+  <programme start="20261202073200 -0500" stop="20261202075500 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Maternal Capacitance</desc>
+  </programme>
+  <programme start="20261202075500 -0500" stop="20261202081700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Cushion Saturation</desc>
+  </programme>
+  <programme start="20261202081700 -0500" stop="20261202083800 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">The Terminator Decoupling</desc>
+  </programme>
+  <programme start="20261202083800 -0500" stop="20261202090200 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Release the Dogs</desc>
+  </programme>
+  <programme start="20261202090200 -0500" stop="20261202092600 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Corey's Been Dead for an Hour</desc>
+  </programme>
+  <programme start="20261202092600 -0500" stop="20261202095100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Kissing Abraham Lincoln</desc>
+  </programme>
+  <programme start="20261202095100 -0500" stop="20261202101300 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Walnuts and Demerol</desc>
+  </programme>
+  <programme start="20261202101300 -0500" stop="20261202103500 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Castrating Sheep in Montana</desc>
+  </programme>
+  <programme start="20261202103500 -0500" stop="20261202105900 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Don't Worry, Speed Racer</desc>
+  </programme>
+  <programme start="20261202105900 -0500" stop="20261202113800 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Survivors</desc>
+  </programme>
+  <programme start="20261202113800 -0500" stop="20261202133800 -0500" channel="WC.co">
+    <title lang="es">Charlie y la fábrica de chocolate</title>
+    <desc lang="es">Charlie Bucket, un niño muy bueno de una familia muy pobre, gana un concurso para disfrutar de una visita de un día a la gigantesca fábrica de chocolate del excéntrico Willy Wonka y su equipo de Oompa-Loompas, junto con otros cuatro niños.</desc>
+  </programme>
+  <programme start="20261202133800 -0500" stop="20261202155700 -0500" channel="WC.co">
+    <title lang="es">El plan perfecto</title>
+    <desc lang="es">Durante un asalto a un banco de Manhattan, un rudo policía y un inteligente ladrón se enfrentan en el clásico juego del gato y el ratón, en medio del cual se encuentran los rehenes.</desc>
+  </programme>
+  <programme start="20261202155700 -0500" stop="20261202182600 -0500" channel="WC.co">
+    <title lang="es">El hombre de acero</title>
+    <desc lang="es">Transportado a la Tierra hace años desde Krypton, Clark ha crecido en una granja de Kansas. Criado con los valores de sus padres adoptivos, descubre que tiene grandes poderes que le exigirán grandes responsabilidades.</desc>
+  </programme>
+  <programme start="20261202182600 -0500" stop="20261202210000 -0500" channel="WC.co">
+    <title lang="es">El Hombre Araña 3</title>
+    <desc lang="es">Peter parece haber conseguido un equilibrio entre su relación con Mary Jane y sus responsabilidades como súperhéroe. Pero una tormenta amenaza en el horizonte: su traje cambia de repente, volviéndose negro y mejorando sus poderes.</desc>
+  </programme>
+  <programme start="20261202210000 -0500" stop="20261202224600 -0500" channel="WC.co">
+    <title lang="es">Kung Fu Panda 3</title>
+    <desc lang="es">Cuando Po se reencuentra con su padre perdido, ambos emprenden un viaje a un paraíso secreto. Sin embargo, Po tiene una nueva misión: el villano Kai ha empezado a atacar a los maestros Kung Fu para quedarse con sus poderes.</desc>
+  </programme>
+  <programme start="20261202224600 -0500" stop="20261202230900 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Killer Robot Instability</desc>
+  </programme>
+  <programme start="20261202230900 -0500" stop="20261202233200 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Friendship Algorithm</desc>
+  </programme>
+  <programme start="20261202233200 -0500" stop="20261202235600 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Financial Permeability</desc>
+  </programme>
+  <programme start="20261202235600 -0500" stop="20261203001700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Maternal Capacitance</desc>
+  </programme>
+  <programme start="20261203001700 -0500" stop="20261203003800 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Cushion Saturation</desc>
+  </programme>
+  <programme start="20261203003800 -0500" stop="20261203010100 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Terminator Decoupling</desc>
+  </programme>
+  <programme start="20261203010100 -0500" stop="20261203012400 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">Release the Dogs</desc>
+  </programme>
+  <programme start="20261203012400 -0500" stop="20261203014600 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Corey's Been Dead for an Hour</desc>
+  </programme>
+  <programme start="20261203014600 -0500" stop="20261203020900 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Kissing Abraham Lincoln</desc>
+  </programme>
+  <programme start="20261203020900 -0500" stop="20261203023100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Walnuts and Demerol</desc>
+  </programme>
+  <programme start="20261203023100 -0500" stop="20261203025500 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Castrating Sheep in Montana</desc>
+  </programme>
+  <programme start="20261203025500 -0500" stop="20261203031700 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Don't Worry, Speed Racer</desc>
+  </programme>
+  <programme start="20261203031700 -0500" stop="20261203050000 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">¡Comencemos!</desc>
+  </programme>
+  <programme start="20261203050000 -0500" stop="20261203061400 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Bicephaly</desc>
+  </programme>
+  <programme start="20261203061400 -0500" stop="20261203082200 -0500" channel="WC.co">
+    <title lang="es">El Hombre Araña 3</title>
+    <desc lang="es">Peter parece haber conseguido un equilibrio entre su relación con Mary Jane y sus responsabilidades como súperhéroe. Pero una tormenta amenaza en el horizonte: su traje cambia de repente, volviéndose negro y mejorando sus poderes.</desc>
+  </programme>
+  <programme start="20261203082200 -0500" stop="20261203084300 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Work Song Nanocluster</desc>
+  </programme>
+  <programme start="20261203084300 -0500" stop="20261203090500 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Dead Hooker Juxtaposition</desc>
+  </programme>
+  <programme start="20261203090500 -0500" stop="20261203092700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Hofstadter Isotope</desc>
+  </programme>
+  <programme start="20261203092700 -0500" stop="20261203095100 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Vegas Renormalization</desc>
+  </programme>
+  <programme start="20261203095100 -0500" stop="20261203100900 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">La turbulencia de la materia secreta</desc>
+  </programme>
+  <programme start="20261203100900 -0500" stop="20261203103300 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Monopolar Expedition</desc>
+  </programme>
+  <programme start="20261203103300 -0500" stop="20261203105700 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">That's Summer Sausage, Not Salami</desc>
+  </programme>
+  <programme start="20261203105700 -0500" stop="20261203112100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">My Damn Stalker</desc>
+  </programme>
+  <programme start="20261203112100 -0500" stop="20261203114200 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Young People Have Phlegm Too</desc>
+  </programme>
+  <programme start="20261203114200 -0500" stop="20261203120500 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">I Merely Slept With a Commie</desc>
+  </programme>
+  <programme start="20261203120500 -0500" stop="20261203122900 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">It Never Rains in Hooterville</desc>
+  </programme>
+  <programme start="20261203122900 -0500" stop="20261203125300 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Smooth as a Ken Doll</desc>
+  </programme>
+  <programme start="20261203125300 -0500" stop="20261203134200 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Head of the Snake</desc>
+  </programme>
+  <programme start="20261203134200 -0500" stop="20261203151300 -0500" channel="WC.co">
+    <title lang="es">Madagascar</title>
+    <desc lang="es">Alex, Marty, Merman y Gloria, un grupo de animales que hasta ahora han vivido felices en un zoológico, deciden escaparse y explorar el mundo desconocido, sin imaginar dónde acabará su aventura.</desc>
+  </programme>
+  <programme start="20261203151300 -0500" stop="20261203170900 -0500" channel="WC.co">
+    <title lang="es">Un jefe en pañales 2: Negocios de familia</title>
+    <desc lang="es">Los hermanos Templeton se han convertido en adultos y se han alejado el uno del otro, pero un nuevo jefe bebé con un enfoque de vanguardia está a punto de unirlos nuevamente e inspirar un nuevo negocio familiar.</desc>
+  </programme>
+  <programme start="20261203170900 -0500" stop="20261203185800 -0500" channel="WC.co">
+    <title lang="es">Kung Fu Panda 3</title>
+    <desc lang="es">Cuando Po se reencuentra con su padre perdido, ambos emprenden un viaje a un paraíso secreto. Sin embargo, Po tiene una nueva misión: el villano Kai ha empezado a atacar a los maestros Kung Fu para quedarse con sus poderes.</desc>
+  </programme>
+  <programme start="20261203185800 -0500" stop="20261203210000 -0500" channel="WC.co">
+    <title lang="es">Terremoto: La falla de San Andrés</title>
+    <desc lang="es">La falla de San Andrés acaba cediendo ante las temibles fuerzas telúricas y desencadena un terremoto de magnitud nueve en California. Ray y su ex esposa Emma viajarán a San Francisco para salvar a su única hija, Blake.</desc>
+  </programme>
+  <programme start="20261203210000 -0500" stop="20261203232100 -0500" channel="WC.co">
+    <title lang="es">Un sueño posible</title>
+    <desc lang="es">Michael Oher es un joven afroamericano sin hogar, que encuentra ayuda y cobijo de una familia dispuesta a prestarle el apoyo necesario para que pueda desarrollar todo su potencial, tanto en el deporte como en la vida.</desc>
+  </programme>
+  <programme start="20261203232100 -0500" stop="20261203234100 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Work Song Nanocluster</desc>
+  </programme>
+  <programme start="20261203234100 -0500" stop="20261204000400 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Dead Hooker Juxtaposition</desc>
+  </programme>
+  <programme start="20261204000400 -0500" stop="20261204002600 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Hofstadter Isotope</desc>
+  </programme>
+  <programme start="20261204002600 -0500" stop="20261204004900 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Vegas Renormalization</desc>
+  </programme>
+  <programme start="20261204004900 -0500" stop="20261204010700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">La turbulencia de la materia secreta</desc>
+  </programme>
+  <programme start="20261204010700 -0500" stop="20261204013000 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Monopolar Expedition</desc>
+  </programme>
+  <programme start="20261204013000 -0500" stop="20261204015300 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">That's Summer Sausage, Not Salami</desc>
+  </programme>
+  <programme start="20261204015300 -0500" stop="20261204021600 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">My Damn Stalker</desc>
+  </programme>
+  <programme start="20261204021600 -0500" stop="20261204023800 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Young People Have Phlegm Too</desc>
+  </programme>
+  <programme start="20261204023800 -0500" stop="20261204030200 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">I Merely Slept With a Commie</desc>
+  </programme>
+  <programme start="20261204030200 -0500" stop="20261204032500 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">It Never Rains in Hooterville</desc>
+  </programme>
+  <programme start="20261204032500 -0500" stop="20261204034600 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Smooth as a Ken Doll</desc>
+  </programme>
+  <programme start="20261204034600 -0500" stop="20261204050000 -0500" channel="WC.co">
+    <title lang="es">All American</title>
+    <desc lang="es">Connection</desc>
+  </programme>
+  <programme start="20261204050000 -0500" stop="20261204060500 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Las patadas consiguen damas</desc>
+  </programme>
+  <programme start="20261204060500 -0500" stop="20261204062200 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Gothowitz Deviation</desc>
+  </programme>
+  <programme start="20261204062200 -0500" stop="20261204064200 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Pirate Solution</desc>
+  </programme>
+  <programme start="20261204064200 -0500" stop="20261204070400 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Creepy Candy Coating Corollary</desc>
+  </programme>
+  <programme start="20261204070400 -0500" stop="20261204072600 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Cornhusker Vortex</desc>
+  </programme>
+  <programme start="20261204072600 -0500" stop="20261204075100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Aunt Myra Doesn't Pee a Lot</desc>
+  </programme>
+  <programme start="20261204075100 -0500" stop="20261204081200 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Tucked, Taped and Gorgeous</desc>
+  </programme>
+  <programme start="20261204081200 -0500" stop="20261204083500 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Mr. McGlue's Feedbag</desc>
+  </programme>
+  <programme start="20261204083500 -0500" stop="20261204085900 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Adoptando chicas</desc>
+  </programme>
+  <programme start="20261204085900 -0500" stop="20261204092200 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Chicas y helado</desc>
+  </programme>
+  <programme start="20261204092200 -0500" stop="20261204094400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Aves grandes, arañas y mamá</desc>
+  </programme>
+  <programme start="20261204094400 -0500" stop="20261204101500 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">As degenerado</desc>
+  </programme>
+  <programme start="20261204101500 -0500" stop="20261204121300 -0500" channel="WC.co">
+    <title lang="es">Un jefe en pañales 2: Negocios de familia</title>
+    <desc lang="es">Los hermanos Templeton se han convertido en adultos y se han alejado el uno del otro, pero un nuevo jefe bebé con un enfoque de vanguardia está a punto de unirlos nuevamente e inspirar un nuevo negocio familiar.</desc>
+  </programme>
+  <programme start="20261204121300 -0500" stop="20261204134400 -0500" channel="WC.co">
+    <title lang="es">Madagascar</title>
+    <desc lang="es">Alex, Marty, Merman y Gloria, un grupo de animales que hasta ahora han vivido felices en un zoológico, deciden escaparse y explorar el mundo desconocido, sin imaginar dónde acabará su aventura.</desc>
+  </programme>
+  <programme start="20261204134400 -0500" stop="20261204151300 -0500" channel="WC.co">
+    <title lang="es">Madagascar 2: Escape a África</title>
+    <desc lang="es">Esta vez, en un avión comandado por los pingüinos, los animales llegan por accidente a África. Allí, Alex, Marty, Melman y los demás se encontrarán con sus raíces, las cuales lejos están de la selva de asfalto.</desc>
+  </programme>
+  <programme start="20261204151300 -0500" stop="20261204164800 -0500" channel="WC.co">
+    <title lang="es">Madagascar 3: Los fugitivos</title>
+    <desc lang="es">Alex, Marty, Melman y Gloria están decididos a regresar como sea al Zoo de Central Park en Nueva York. Tras abandonar África, toman un desvío y emergen, literalmente, en Europa.</desc>
+  </programme>
+  <programme start="20261204164800 -0500" stop="20261204190800 -0500" channel="WC.co">
+    <title lang="es">Un sueño posible</title>
+    <desc lang="es">Michael Oher es un joven afroamericano sin hogar, que encuentra ayuda y cobijo de una familia dispuesta a prestarle el apoyo necesario para que pueda desarrollar todo su potencial, tanto en el deporte como en la vida.</desc>
+  </programme>
+  <programme start="20261204190800 -0500" stop="20261204210000 -0500" channel="WC.co">
+    <title lang="es">El último hombre</title>
+    <desc lang="es">John Smith es un pistolero sin moral que llega a un pueblo de Texas. Este lugar tiene un ambiente pesado ya que, en él, dos bandas rivales se intentan apoderar del pueblo al que este ha llegado.</desc>
+  </programme>
+  <programme start="20261204210000 -0500" stop="20261204230900 -0500" channel="WC.co">
+    <title lang="es">Sicario</title>
+    <desc lang="es">En la zona fronteriza que se extiende entre Estados Unidos y México la joven Kate Macer, una idealista agente del FBI, es reclutada por una fuerza de élite del Gobierno para luchar contra el narcotráfico.</desc>
+  </programme>
+  <programme start="20261204230900 -0500" stop="20261204233300 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">Temporada 3 Episodio 1 - La fluctuación del abrelatas eléctrico</desc>
+  </programme>
+  <programme start="20261204233300 -0500" stop="20261204235600 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">Temporada 3 Episodio 2 - Las conjeturas de Jiminy</desc>
+  </programme>
+  <programme start="20261204235600 -0500" stop="20261205001900 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">Temporada 3 Episodio 3 - La variante Gothowitz</desc>
+  </programme>
+  <programme start="20261205001900 -0500" stop="20261205004200 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">Temporada 3 Episodio 4 - La solución del pirata</desc>
+  </programme>
+  <programme start="20261205004200 -0500" stop="20261205010500 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">Temporada 3 Episodio 5 - El teorema del baño de caramelo</desc>
+  </programme>
+  <programme start="20261205010500 -0500" stop="20261205012600 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">Temporada 3 Episodio 6 - La guerra de las cometas</desc>
+  </programme>
+  <programme start="20261205012600 -0500" stop="20261205015000 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Temporada 4 Episodio 20 - La tía Myra no orina mucho</desc>
+  </programme>
+  <programme start="20261205015000 -0500" stop="20261205021300 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Temporada 4 Episodio 21 - La apuesta</desc>
+  </programme>
+  <programme start="20261205021300 -0500" stop="20261205023700 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Temporada 4 Episodio 22 - Adoptando chicas</desc>
+  </programme>
+  <programme start="20261205023700 -0500" stop="20261205025800 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Temporada 4 Episodio 23 - El oso hormiguero tiene cara de loco</desc>
+  </programme>
+  <programme start="20261205025800 -0500" stop="20261205032000 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Temporada 4 Episodio 24 - Prostitutas y helado</desc>
+  </programme>
+  <programme start="20261205032000 -0500" stop="20261205034300 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Temporada 5 Episodio 1 - Aves grandes, arañas y mamá</desc>
+  </programme>
+  <programme start="20261205034300 -0500" stop="20261205042700 -0500" channel="WC.co">
+    <title lang="es">All American</title>
+  </programme>
+  <programme start="20261205042700 -0500" stop="20261205045000 -0500" channel="WC.co">
+    <title lang="es">Search party</title>
+  </programme>
+  <programme start="20261205045000 -0500" stop="20261205050000 -0500" channel="WC.co">
+    <title lang="es">Hollywood one on one</title>
+  </programme>
+  <programme start="20261205050000 -0500" stop="20261205062200 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+  </programme>
+  <programme start="20261205062200 -0500" stop="20261205064400 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Pirate Solution</desc>
+  </programme>
+  <programme start="20261205064400 -0500" stop="20261205070500 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Creepy Candy Coating Corollary</desc>
+  </programme>
+  <programme start="20261205070500 -0500" stop="20261205072700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Cornhusker Vortex</desc>
+  </programme>
+  <programme start="20261205072700 -0500" stop="20261205075100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Aunt Myra Doesn't Pee a Lot</desc>
+  </programme>
+  <programme start="20261205075100 -0500" stop="20261205081400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Tucked, Taped and Gorgeous</desc>
+  </programme>
+  <programme start="20261205081400 -0500" stop="20261205083700 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Mr. Mcglue's Feedbag</desc>
+  </programme>
+  <programme start="20261205083700 -0500" stop="20261205090200 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Anteaters. They're Just Crazy-lookin'</desc>
+  </programme>
+  <programme start="20261205090200 -0500" stop="20261205092600 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Prostitutes and Gelato</desc>
+  </programme>
+  <programme start="20261205092600 -0500" stop="20261205094900 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Large Birds, Spiders and Mom</desc>
+  </programme>
+  <programme start="20261205094900 -0500" stop="20261205111900 -0500" channel="WC.co">
+    <title lang="es">Madagascar 2: Escape a África</title>
+    <desc lang="es">Esta vez, en un avión comandado por los pingüinos, los animales llegan por accidente a África. Allí, Alex, Marty, Melman y los demás se encontrarán con sus raíces, las cuales lejos están de la selva de asfalto.</desc>
+  </programme>
+  <programme start="20261205111900 -0500" stop="20261205125400 -0500" channel="WC.co">
+    <title lang="es">Madagascar 3: Los fugitivos</title>
+    <desc lang="es">Alex, Marty, Melman y Gloria están decididos a regresar como sea al Zoo de Central Park en Nueva York. Tras abandonar África, toman un desvío y emergen, literalmente, en Europa.</desc>
+  </programme>
+  <programme start="20261205125400 -0500" stop="20261205144400 -0500" channel="WC.co">
+    <title lang="es">The Fast and the Furious</title>
+    <desc lang="es">Un corredor callejero clandestino sin igual es sometido a la prueba definitiva por un detective encubierto que está dispuesto a superar todos los límites.</desc>
+  </programme>
+  <programme start="20261205144400 -0500" stop="20261205163700 -0500" channel="WC.co">
+    <title lang="es">2 Fast 2 Furious</title>
+    <desc lang="es">Brian está de vuelta en Miami y, obviamente, regresa a las calles con las ya famosas picadas. Ahora, debe infiltrarse en una organización criminal y atrapar a un traficante de drogas para que su ex jefe de la policía borre sus antecedentes.</desc>
+  </programme>
+  <programme start="20261205163700 -0500" stop="20261205183900 -0500" channel="WC.co">
+    <title lang="es">Fast &amp; Furious</title>
+    <desc lang="es">Para investigar una serie de robos, un policía de Los Angeles se introduce en el mundo de las carreras clandestinas de autos. Pero su vida peligra cuando su verdadera identidad es sospechada.</desc>
+  </programme>
+  <programme start="20261205183900 -0500" stop="20261205205900 -0500" channel="WC.co">
+    <title lang="es">Rápidos y Furiosos: 5in Control</title>
+    <desc lang="es">Dom y su equipo de corredores callejeros planean un masivo atraco para poder comprar su libertad mientras están en la miran de un poderoso cartel de drogas.</desc>
+  </programme>
+  <programme start="20261205205900 -0500" stop="20261205231900 -0500" channel="WC.co">
+    <title lang="es">Fast &amp; Furious 6</title>
+    <desc lang="es">Desde que Dom y Brian le robaron a un mafioso cien millones de dólares, se encuentran en paradero desconocido, y no pueden regresar a casa porque la ley los persigue. Entretanto, Hobbs le pide a Dom que reúna a su equipo en Londres.</desc>
+  </programme>
+  <programme start="20261205231900 -0500" stop="20261206005400 -0500" channel="WC.co">
+    <title lang="es">Along Came Polly</title>
+    <desc lang="es">Reuben se lleva una gran sorpresa cuando su esposa lo abandona en plena luna de miel. Un encuentro casual con una amiga de la infancia lo sumerge en un torbellino amoroso que incluye deportes extremos, comida picante y bailes de salsa.</desc>
+  </programme>
+  <programme start="20261206005400 -0500" stop="20261206011500 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Guitarist Amplification</desc>
+  </programme>
+  <programme start="20261206011500 -0500" stop="20261206013700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Adhesive Duck Deficiency</desc>
+  </programme>
+  <programme start="20261206013700 -0500" stop="20261206015800 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Vengeance Formulation</desc>
+  </programme>
+  <programme start="20261206015800 -0500" stop="20261206022100 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Gorilla Experiment</desc>
+  </programme>
+  <programme start="20261206022100 -0500" stop="20261206024300 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Maternal Congruence</desc>
+  </programme>
+  <programme start="20261206024300 -0500" stop="20261206030400 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Psychic Vortex</desc>
+  </programme>
+  <programme start="20261206030400 -0500" stop="20261206032800 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Media Room Slash Dungeon</desc>
+  </programme>
+  <programme start="20261206032800 -0500" stop="20261206034900 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Dum Diddy Dum Diddy Doo</desc>
+  </programme>
+  <programme start="20261206034900 -0500" stop="20261206041300 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">City of Great Racks</desc>
+  </programme>
+  <programme start="20261206041300 -0500" stop="20261206050000 -0500" channel="WC.co">
+    <title lang="es">All American</title>
+    <desc lang="es">Kids See Ghosts</desc>
+  </programme>
+  <programme start="20261206050000 -0500" stop="20261206051200 -0500" channel="WC.co">
+    <title lang="es">Hollywood One on One</title>
+  </programme>
+  <programme start="20261206051200 -0500" stop="20261206052600 -0500" channel="WC.co">
+    <title lang="es">Hollywood One on One</title>
+  </programme>
+  <programme start="20261206052600 -0500" stop="20261206060300 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Minefields</desc>
+  </programme>
+  <programme start="20261206060300 -0500" stop="20261206064000 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Empieza la fiesta</desc>
+  </programme>
+  <programme start="20261206064000 -0500" stop="20261206070100 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Einstein Approximation</desc>
+  </programme>
+  <programme start="20261206070100 -0500" stop="20261206072400 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Large Hadron Collision</desc>
+  </programme>
+  <programme start="20261206072400 -0500" stop="20261206074700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Excelsior Acquisition</desc>
+  </programme>
+  <programme start="20261206074700 -0500" stop="20261206080900 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Precious Fragmentation</desc>
+  </programme>
+  <programme start="20261206080900 -0500" stop="20261206083200 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Pants Alternative</desc>
+  </programme>
+  <programme start="20261206083200 -0500" stop="20261206085400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Is There a Mrs. Waffles?</desc>
+  </programme>
+  <programme start="20261206085400 -0500" stop="20261206091700 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Viento a favor</desc>
+  </programme>
+  <programme start="20261206091700 -0500" stop="20261206094100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Kinda Like Necrophilia</desc>
+  </programme>
+  <programme start="20261206094100 -0500" stop="20261206100400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Meander to Your Dander</desc>
+  </programme>
+  <programme start="20261206100400 -0500" stop="20261206102800 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">A Little Clammy and None Too Fresh</desc>
+  </programme>
+  <programme start="20261206102800 -0500" stop="20261206105000 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">The Soil Is Moist</desc>
+  </programme>
+  <programme start="20261206105000 -0500" stop="20261206124000 -0500" channel="WC.co">
+    <title lang="es">Rápido y furioso</title>
+    <desc lang="es">Para investigar una serie de robos, un policía de Los Angeles se introduce en el mundo de las carreras clandestinas de autos. Pero su vida peligra cuando su verdadera identidad es sospechada.</desc>
+  </programme>
+  <programme start="20261206124000 -0500" stop="20261206143200 -0500" channel="WC.co">
+    <title lang="es">Más rápido más furioso</title>
+    <desc lang="es">Brian está de vuelta en Miami y, obviamente, regresa a las calles con las ya famosas picadas. Ahora, debe infiltrarse en una organización criminal y atrapar a un traficante de drogas para que su ex jefe de la policía borre sus antecedentes.</desc>
+  </programme>
+  <programme start="20261206143200 -0500" stop="20261206162200 -0500" channel="WC.co">
+    <title lang="es">Rápidos y furiosos</title>
+    <desc lang="es">Para investigar una serie de robos, un policía de Los Angeles se introduce en el mundo de las carreras clandestinas de autos. Pero su vida peligra cuando su verdadera identidad es sospechada.</desc>
+  </programme>
+  <programme start="20261206162200 -0500" stop="20261206184100 -0500" channel="WC.co">
+    <title lang="es">Rápidos y furiosos: 5in control</title>
+    <desc lang="es">Desde que Brian y Mia sacaron a Toretto de la cárcel, se han visto obligados a huir y cruzar muchas fronteras para evitar a la policía. Pero los tres saben muy bien que tienen de poner fin a esta situación.</desc>
+  </programme>
+  <programme start="20261206184100 -0500" stop="20261206210000 -0500" channel="WC.co">
+    <title lang="es">Rápidos y furiosos 6</title>
+    <desc lang="es">Desde que Dom y Brian le robaron a un mafioso cien millones de dólares, se encuentran en paradero desconocido, y no pueden regresar a casa porque la ley los persigue. Entretanto, Hobbs le pide a Dom que reúna a su equipo en Londres.</desc>
+  </programme>
+  <programme start="20261206210000 -0500" stop="20261206223800 -0500" channel="WC.co">
+    <title lang="es">Mi novia Polly</title>
+    <desc lang="es">Reuben se lleva una gran sorpresa cuando su esposa lo abandona en plena luna de miel. Un encuentro casual con una amiga de la infancia lo sumerge en un torbellino amoroso que incluye deportes extremos, comida picante y bailes de salsa.</desc>
+  </programme>
+  <programme start="20261206223800 -0500" stop="20261206230100 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Bozeman Reaction</desc>
+  </programme>
+  <programme start="20261206230100 -0500" stop="20261206232200 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Einstein Approximation</desc>
+  </programme>
+  <programme start="20261206232200 -0500" stop="20261206234500 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Large Hadron Collision</desc>
+  </programme>
+  <programme start="20261206234500 -0500" stop="20261207000900 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Excelsior Acquisition</desc>
+  </programme>
+  <programme start="20261207000900 -0500" stop="20261207003100 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Precious Fragmentation</desc>
+  </programme>
+  <programme start="20261207003100 -0500" stop="20261207005500 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Pants Alternative</desc>
+  </programme>
+  <programme start="20261207005500 -0500" stop="20261207011600 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Is There a Mrs. Waffles?</desc>
+  </programme>
+  <programme start="20261207011600 -0500" stop="20261207013900 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Viento a favor</desc>
+  </programme>
+  <programme start="20261207013900 -0500" stop="20261207020200 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Kinda Like Necrophilia</desc>
+  </programme>
+  <programme start="20261207020200 -0500" stop="20261207022600 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Meander to Your Dander</desc>
+  </programme>
+  <programme start="20261207022600 -0500" stop="20261207025000 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">A Little Clammy and None Too Fresh</desc>
+  </programme>
+  <programme start="20261207025000 -0500" stop="20261207031100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">The Soil Is Moist</desc>
+  </programme>
+  <programme start="20261207031100 -0500" stop="20261207035400 -0500" channel="WC.co">
+    <title lang="es">All American</title>
+    <desc lang="es">100%</desc>
+  </programme>
+  <programme start="20261207035400 -0500" stop="20261207043500 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Empieza la fiesta</desc>
+  </programme>
+  <programme start="20261207043500 -0500" stop="20261207044800 -0500" channel="WC.co">
+    <title lang="es">Hollywood One on One</title>
+  </programme>
+  <programme start="20261207044800 -0500" stop="20261207050000 -0500" channel="WC.co">
+    <title lang="es">Hollywood One on One</title>
+  </programme>
+  <programme start="20261207050000 -0500" stop="20261207050200 -0500" channel="WC.co">
+    <title lang="es">TNT Buzz</title>
+  </programme>
+  <programme start="20261207050200 -0500" stop="20261207050500 -0500" channel="WC.co">
+    <title lang="es">TNT Buzz</title>
+  </programme>
+  <programme start="20261207050500 -0500" stop="20261207053400 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">The Fall</desc>
+  </programme>
+  <programme start="20261207053400 -0500" stop="20261207062200 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">The Rise</desc>
+  </programme>
+  <programme start="20261207062200 -0500" stop="20261207065000 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">Girl in the Basement</desc>
+  </programme>
+  <programme start="20261207065000 -0500" stop="20261207071200 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Wheaton Recurrence</desc>
+  </programme>
+  <programme start="20261207071200 -0500" stop="20261207073400 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Spaghetti Catalyst</desc>
+  </programme>
+  <programme start="20261207073400 -0500" stop="20261207075700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Plimpton Stimulation</desc>
+  </programme>
+  <programme start="20261207075700 -0500" stop="20261207081900 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Staircase Implementation</desc>
+  </programme>
+  <programme start="20261207081900 -0500" stop="20261207084100 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Lunar Excitation</desc>
+  </programme>
+  <programme start="20261207084100 -0500" stop="20261207090400 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Robotic Manipulation</desc>
+  </programme>
+  <programme start="20261207090400 -0500" stop="20261207092800 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Winky-Dink Time</desc>
+  </programme>
+  <programme start="20261207092800 -0500" stop="20261207095200 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Rough Night in Hump Junction</desc>
+  </programme>
+  <programme start="20261207095200 -0500" stop="20261207101600 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Look at Me, Mommy, I'm Pretty</desc>
+  </programme>
+  <programme start="20261207101600 -0500" stop="20261207103900 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Fish in a Drawer</desc>
+  </programme>
+  <programme start="20261207103900 -0500" stop="20261207110300 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">If My Hole Could Talk</desc>
+  </programme>
+  <programme start="20261207110300 -0500" stop="20261207112700 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Waiting for the Right Snapper</desc>
+  </programme>
+  <programme start="20261207112700 -0500" stop="20261207115600 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Golpear primero</desc>
+  </programme>
+  <programme start="20261207115600 -0500" stop="20261207134300 -0500" channel="WC.co">
+    <title lang="es">Rápido y furioso: Reto Tokio</title>
+    <desc lang="es">Tras ser amenazado con ir a prisión, Sean es enviado a vivir a Tokio, donde rápidamente se involucra con el mundo de las carreras de autos ilegales. Su peor decisión sera entrometerce con los Yakuza, la mafia japonesa.</desc>
+  </programme>
+  <programme start="20261207134300 -0500" stop="20261207160200 -0500" channel="WC.co">
+    <title lang="es">Rápidos y furiosos 7</title>
+    <desc lang="es">Toreto, Brian y su equipo pudieron regresar finalmente a EE. UU. Ellos desean adaptarse a una vida en la legalidad, pero ninguno de ellos imagina que un frío asesino, entrenado para realizar operaciones secretas, se cruzará en sus vidas</desc>
+  </programme>
+  <programme start="20261207160200 -0500" stop="20261207182600 -0500" channel="WC.co">
+    <title lang="es">Rápidos y furiosos 8</title>
+    <desc lang="es">El equipo parece llevar una vida bastante normal: Dom y Letty disfrutan su luna de miel, y Brian y Mia están fuera de juego. Su tranquilidad se verá amenazada cuando una misteriosa mujer seduzca a Dom para retornar al mundo del crimen.</desc>
+  </programme>
+  <programme start="20261207182600 -0500" stop="20261207210100 -0500" channel="WC.co">
+    <title lang="es">Rápidos y furiosos: Hobbs y Shaw</title>
+    <desc lang="es">El abogado Luke Hobbs y el marginado Deckard Shaw forman una alianza improbable cuando un villano cibernético amenaza el futuro de la humanidad.</desc>
+  </programme>
+  <programme start="20261207210100 -0500" stop="20261207233200 -0500" channel="WC.co">
+    <title lang="es">Rápidos y furiosos 9</title>
+    <desc lang="es">Dom Toretto lleva una vida tranquila fuera de alcance con Letty y su hijo, el pequeño Brian, pero saben que el peligro siempre acecha en su tranquilo horizonte.</desc>
+  </programme>
+  <programme start="20261207233200 -0500" stop="20261207235500 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Wheaton Recurrence</desc>
+  </programme>
+  <programme start="20261207235500 -0500" stop="20261208001700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Spaghetti Catalyst</desc>
+  </programme>
+  <programme start="20261208001700 -0500" stop="20261208004000 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Plimpton Stimulation</desc>
+  </programme>
+  <programme start="20261208004000 -0500" stop="20261208010200 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Staircase Implementation</desc>
+  </programme>
+  <programme start="20261208010200 -0500" stop="20261208012400 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Lunar Excitation</desc>
+  </programme>
+  <programme start="20261208012400 -0500" stop="20261208014700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Robotic Manipulation</desc>
+  </programme>
+  <programme start="20261208014700 -0500" stop="20261208021000 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Winky-Dink Time</desc>
+  </programme>
+  <programme start="20261208021000 -0500" stop="20261208023400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Rough Night in Hump Junction</desc>
+  </programme>
+  <programme start="20261208023400 -0500" stop="20261208025700 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Look at Me, Mommy, I'm Pretty</desc>
+  </programme>
+  <programme start="20261208025700 -0500" stop="20261208032000 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Fish in a Drawer</desc>
+  </programme>
+  <programme start="20261208032000 -0500" stop="20261208034100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">If My Hole Could Talk</desc>
+  </programme>
+  <programme start="20261208034100 -0500" stop="20261208040400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Waiting for the Right Snapper</desc>
+  </programme>
+  <programme start="20261208040400 -0500" stop="20261208044900 -0500" channel="WC.co">
+    <title lang="es">All American</title>
+    <desc lang="es">Mass Appeal</desc>
+  </programme>
+  <programme start="20261208044900 -0500" stop="20261208050000 -0500" channel="WC.co">
+    <title lang="es">Hollywood One on One</title>
+  </programme>
+  <programme start="20261208050000 -0500" stop="20261208053400 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Long, Long Way From Home</desc>
+  </programme>
+  <programme start="20261208053400 -0500" stop="20261208061100 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Topo</desc>
+  </programme>
+  <programme start="20261208061100 -0500" stop="20261208063500 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Taterhead Is Our Love Child</desc>
+  </programme>
+  <programme start="20261208063500 -0500" stop="20261208065800 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Pie Hole, Herb</desc>
+  </programme>
+  <programme start="20261208065800 -0500" stop="20261208072200 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Damn You, Eggs Benedict</desc>
+  </programme>
+  <programme start="20261208072200 -0500" stop="20261208074400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">The Flavin' and the Mavin</desc>
+  </programme>
+  <programme start="20261208074400 -0500" stop="20261208080800 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">A Jock Strap in Hell</desc>
+  </programme>
+  <programme start="20261208080800 -0500" stop="20261208083100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">It's Always Nazi Week</desc>
+  </programme>
+  <programme start="20261208083100 -0500" stop="20261208085700 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Esqueleto</desc>
+  </programme>
+  <programme start="20261208085700 -0500" stop="20261208104700 -0500" channel="WC.co">
+    <title lang="es">Rápido y furioso: Reto Tokio</title>
+    <desc lang="es">Tras ser amenazado con ir a prisión, Sean es enviado a vivir a Tokio, donde rápidamente se involucra con el mundo de las carreras de autos ilegales. Su peor decisión sera entrometerce con los Yakuza, la mafia japonesa.</desc>
+  </programme>
+  <programme start="20261208104700 -0500" stop="20261208131100 -0500" channel="WC.co">
+    <title lang="es">Rápidos y furiosos 7</title>
+    <desc lang="es">Toreto, Brian y su equipo pudieron regresar finalmente a EE. UU. Ellos desean adaptarse a una vida en la legalidad, pero ninguno de ellos imagina que un frío asesino, entrenado para realizar operaciones secretas, se cruzará en sus vidas.</desc>
+  </programme>
+  <programme start="20261208131100 -0500" stop="20261208153600 -0500" channel="WC.co">
+    <title lang="es">Rápidos y furiosos 8</title>
+    <desc lang="es">El equipo parece llevar una vida bastante normal: Dom y Letty disfrutan su luna de miel, y Brian y Mia están fuera de juego. Su tranquilidad se verá amenazada cuando una misteriosa mujer seduzca a Dom para retornar al mundo del crimen.</desc>
+  </programme>
+  <programme start="20261208153600 -0500" stop="20261208181200 -0500" channel="WC.co">
+    <title lang="es">Rápidos y furiosos: Hobbs y Shaw</title>
+    <desc lang="es">El abogado Luke Hobbs y el marginado Deckard Shaw forman una alianza improbable cuando un villano cibernético amenaza el futuro de la humanidad.</desc>
+  </programme>
+  <programme start="20261208181200 -0500" stop="20261208210000 -0500" channel="WC.co">
+    <title lang="es">Rápidos y furiosos 9</title>
+    <desc lang="es">Dom Toretto lleva una vida tranquila fuera de alcance con Letty y su hijo, el pequeño Brian, pero saben que el peligro siempre acecha en su tranquilo horizonte.</desc>
+  </programme>
+  <programme start="20261208210000 -0500" stop="20261208231200 -0500" channel="WC.co">
+    <title lang="es">Megalodón 2: El gran abismo</title>
+    <desc lang="es">Un equipo de investigación inicia una misión que va a explorar las profundidades más abismales del mar. Pero su viaje se convierte en caos cuando un operativo los obliga a librar una batalla de alto riesgo por la supervivencia.</desc>
+  </programme>
+  <programme start="20261208231200 -0500" stop="20261208233500 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Cruciferous Vegetable Amplification</desc>
+  </programme>
+  <programme start="20261208233500 -0500" stop="20261208235800 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Zazzy Substitution</desc>
+  </programme>
+  <programme start="20261208235800 -0500" stop="20261209002000 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Hot Troll Deviation</desc>
+  </programme>
+  <programme start="20261209002000 -0500" stop="20261209004300 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Desperation Emanation</desc>
+  </programme>
+  <programme start="20261209004300 -0500" stop="20261209010600 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Irish Pub Formulation</desc>
+  </programme>
+  <programme start="20261209010600 -0500" stop="20261209012700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Apology Insufficiency</desc>
+  </programme>
+  <programme start="20261209012700 -0500" stop="20261209015100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Taterhead Is Our Love Child</desc>
+  </programme>
+  <programme start="20261209015100 -0500" stop="20261209021400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Pie Hole, Herb</desc>
+  </programme>
+  <programme start="20261209021400 -0500" stop="20261209023500 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Damn You, Eggs Benedict</desc>
+  </programme>
+  <programme start="20261209023500 -0500" stop="20261209025700 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">The Flavin' and the Mavin</desc>
+  </programme>
+  <programme start="20261209025700 -0500" stop="20261209032000 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">A Jock Strap in Hell</desc>
+  </programme>
+  <programme start="20261209032000 -0500" stop="20261209034300 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">It's Always Nazi Week</desc>
+  </programme>
+  <programme start="20261209034300 -0500" stop="20261209042700 -0500" channel="WC.co">
+    <title lang="es">All American</title>
+    <desc lang="es">The Next Episode</desc>
+  </programme>
+  <programme start="20261209042700 -0500" stop="20261209050000 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Long, Long Way From Home</desc>
+  </programme>
+  <programme start="20261209050000 -0500" stop="20261209050200 -0500" channel="WC.co">
+    <title lang="es">TNT Buzz</title>
+  </programme>
+  <programme start="20261209050200 -0500" stop="20261209050400 -0500" channel="WC.co">
+    <title lang="es">TNT Buzz</title>
+  </programme>
+  <programme start="20261209050400 -0500" stop="20261209054100 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Caída en espiral</desc>
+  </programme>
+  <programme start="20261209054100 -0500" stop="20261209072900 -0500" channel="WC.co">
+    <title lang="es">Sin límites</title>
+    <desc lang="es">Un escritor que sufre una crisis de creatividad prueba una píldora inteligente que le permite usar al máximo todas sus facultades mentales. Con la sustancia alcanza el éxito; hasta que alguien comienza a perseguirlo para conocer su secreto.</desc>
+  </programme>
+  <programme start="20261209072900 -0500" stop="20261209075100 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The 21-Second Excitation</desc>
+  </programme>
+  <programme start="20261209075100 -0500" stop="20261209081500 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Boyfriend Complexity</desc>
+  </programme>
+  <programme start="20261209081500 -0500" stop="20261209083800 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Alien Parasite Hypothesis</desc>
+  </programme>
+  <programme start="20261209083800 -0500" stop="20261209090100 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Justice League Recombination</desc>
+  </programme>
+  <programme start="20261209090100 -0500" stop="20261209092500 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Bus Pants Utilization</desc>
+  </programme>
+  <programme start="20261209092500 -0500" stop="20261209094900 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Love Car Displacement</desc>
+  </programme>
+  <programme start="20261209094900 -0500" stop="20261209101400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Lo mejor que se puede comprar</desc>
+  </programme>
+  <programme start="20261209101400 -0500" stop="20261209103800 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Pinocchio's Mouth</desc>
+  </programme>
+  <programme start="20261209103800 -0500" stop="20261209110100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">The Mooch at the Boo</desc>
+  </programme>
+  <programme start="20261209110100 -0500" stop="20261209112500 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">He Smelled the Ham, He Got Excited</desc>
+  </programme>
+  <programme start="20261209112500 -0500" stop="20261209114900 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">The Devil's Lube</desc>
+  </programme>
+  <programme start="20261209114900 -0500" stop="20261209121300 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Thank God for Scoliosis</desc>
+  </programme>
+  <programme start="20261209121300 -0500" stop="20261209124200 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Cobra Kai nunca muere</desc>
+  </programme>
+  <programme start="20261209124200 -0500" stop="20261209145600 -0500" channel="WC.co">
+    <title lang="es">Batman y Robin</title>
+    <desc lang="es">Batman y Robin tratan de mantener su relación, aunque deben evitar que Mr. Freeze y Hiedra Venenosa congelen ciudad Gótica.</desc>
+  </programme>
+  <programme start="20261209145600 -0500" stop="20261209165000 -0500" channel="WC.co">
+    <title lang="es">El Grinch</title>
+    <desc lang="es">Cuando el Grinch, un ogro que odia la Navidad, decide robarse los regalos, conoce a una niña que tampoco siente el espíritu navideño. Ambos tienen muchas cosas en común y juntos van a descubrirlas.</desc>
+  </programme>
+  <programme start="20261209165000 -0500" stop="20261209184100 -0500" channel="WC.co">
+    <title lang="es">Minions</title>
+    <desc lang="es">Acompañado por el rebelde Stuart y el adorable Bob, Kevin emprende un emocionante viaje para conseguir una jefa a quien servir: la terrible Scarlet Overkill.</desc>
+  </programme>
+  <programme start="20261209184100 -0500" stop="20261209210200 -0500" channel="WC.co">
+    <title lang="es">Jack Reacher: Sin regreso</title>
+    <desc lang="es">La Mayor Susan Turner, líder de la antigua unidad militar de Reacher, es falsamente acusada de traición. Jack Reacher tendrá que sacarla de prisión y descubrir la verdad detrás de una conspiración gubernamental para salvar sus vidas.</desc>
+  </programme>
+  <programme start="20261209210200 -0500" stop="20261209231600 -0500" channel="WC.co">
+    <title lang="es">1917</title>
+    <desc lang="es">En lo más crudo de la Primera Guerra Mundial, dos jóvenes soldados británicos, Schofield y Blake reciben una misión aparentemente imposible.</desc>
+  </programme>
+  <programme start="20261209231600 -0500" stop="20261210012200 -0500" channel="WC.co">
+    <title lang="es">El justiciero 2</title>
+    <desc lang="es">Robert McCall se entera de que una de sus amigas, Susan, ha sido asesinada. McCall decide volver a sus viejos métodos y buscar, encontrar y castigar a los perpetradores.</desc>
+  </programme>
+  <programme start="20261210012200 -0500" stop="20261210014200 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The 21-Second Excitation</desc>
+  </programme>
+  <programme start="20261210014200 -0500" stop="20261210020400 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Boyfriend Complexity</desc>
+  </programme>
+  <programme start="20261210020400 -0500" stop="20261210022400 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Alien Parasite Hypothesis</desc>
+  </programme>
+  <programme start="20261210022400 -0500" stop="20261210024500 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Justice League Recombination</desc>
+  </programme>
+  <programme start="20261210024500 -0500" stop="20261210030800 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Bus Pants Utilization</desc>
+  </programme>
+  <programme start="20261210030800 -0500" stop="20261210032800 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Love Car Displacement</desc>
+  </programme>
+  <programme start="20261210032800 -0500" stop="20261210035100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Lo mejor que se puede comprar</desc>
+  </programme>
+  <programme start="20261210035100 -0500" stop="20261210041400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Pinocchio's Mouth</desc>
+  </programme>
+  <programme start="20261210041400 -0500" stop="20261210050000 -0500" channel="WC.co">
+    <title lang="es">All American</title>
+    <desc lang="es">Draft Day</desc>
+  </programme>
+  <programme start="20261210050000 -0500" stop="20261210062100 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Ouroboros</desc>
+  </programme>
+  <programme start="20261210062100 -0500" stop="20261210075000 -0500" channel="WC.co">
+    <title lang="es">Minions</title>
+    <desc lang="es">Acompañado por el rebelde Stuart y el adorable Bob, Kevin emprende un emocionante viaje para conseguir una jefa a quien servir: la terrible Scarlet Overkill.</desc>
+  </programme>
+  <programme start="20261210075000 -0500" stop="20261210081000 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Benefactor Factor</desc>
+  </programme>
+  <programme start="20261210081000 -0500" stop="20261210083300 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Cohabitation Formulation</desc>
+  </programme>
+  <programme start="20261210083300 -0500" stop="20261210085700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Toast Derivation</desc>
+  </programme>
+  <programme start="20261210085700 -0500" stop="20261210092100 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Prestidigitation Approximation</desc>
+  </programme>
+  <programme start="20261210092100 -0500" stop="20261210094200 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Zarnecki Incursion</desc>
+  </programme>
+  <programme start="20261210094200 -0500" stop="20261210100500 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Creo que ofendiste a Don</desc>
+  </programme>
+  <programme start="20261210100500 -0500" stop="20261210102800 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">David Copperfield me drogó</desc>
+  </programme>
+  <programme start="20261210102800 -0500" stop="20261210105200 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Empezaré con el gato</desc>
+  </programme>
+  <programme start="20261210105200 -0500" stop="20261210111400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">She'll Still Be Dead at Halftime</desc>
+  </programme>
+  <programme start="20261210111400 -0500" stop="20261210113500 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">¿El ocu o el pado?</desc>
+  </programme>
+  <programme start="20261210113500 -0500" stop="20261210115900 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">My Son's Enormous Head</desc>
+  </programme>
+  <programme start="20261210115900 -0500" stop="20261210123400 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Contrapeso</desc>
+  </programme>
+  <programme start="20261210123400 -0500" stop="20261210144500 -0500" channel="WC.co">
+    <title lang="es">1917</title>
+    <desc lang="es">En lo más crudo de la Primera Guerra Mundial, dos jóvenes soldados británicos, Schofield y Blake reciben una misión aparentemente imposible.</desc>
+  </programme>
+  <programme start="20261210144500 -0500" stop="20261210165200 -0500" channel="WC.co">
+    <title lang="es">Jack Reacher: Sin regreso</title>
+    <desc lang="es">La Mayor Susan Turner, líder de la antigua unidad militar de Reacher, es falsamente acusada de traición. Jack Reacher tendrá que sacarla de prisión y descubrir la verdad detrás de una conspiración gubernamental para salvar sus vidas.</desc>
+  </programme>
+  <programme start="20261210165200 -0500" stop="20261210185600 -0500" channel="WC.co">
+    <title lang="es">G.I. Joe</title>
+    <desc lang="es">Un equipo militar secreto conocido como G.I. Joe lucha por detener a un psicópata fabricante de armas, que quiere tomar el control del mundo a través de la destrucción de algunas de sus más importantes ciudades.</desc>
+  </programme>
+  <programme start="20261210185600 -0500" stop="20261210210000 -0500" channel="WC.co">
+    <title lang="es">Megalodón 2: El gran abismo</title>
+    <desc lang="es">Un equipo de investigación inicia una misión que va a explorar las profundidades más abismales del mar. Pero su viaje se convierte en caos cuando un operativo los obliga a librar una batalla de alto riesgo por la supervivencia.</desc>
+  </programme>
+  <programme start="20261210210000 -0500" stop="20261210231200 -0500" channel="WC.co">
+    <title lang="es">El justiciero 2</title>
+    <desc lang="es">Robert McCall se entera de que una de sus amigas, Susan, ha sido asesinada. McCall decide volver a sus viejos métodos y buscar, encontrar y castigar a los perpetradores.</desc>
+  </programme>
+  <programme start="20261210231200 -0500" stop="20261210233400 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Thespian Catalyst</desc>
+  </programme>
+  <programme start="20261210233400 -0500" stop="20261210235600 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Benefactor Factor</desc>
+  </programme>
+  <programme start="20261210235600 -0500" stop="20261211001900 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Cohabitation Formulation</desc>
+  </programme>
+  <programme start="20261211001900 -0500" stop="20261211004000 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Toast Derivation</desc>
+  </programme>
+  <programme start="20261211004000 -0500" stop="20261211010300 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Prestidigitation Approximation</desc>
+  </programme>
+  <programme start="20261211010300 -0500" stop="20261211012600 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Zarnecki Incursion</desc>
+  </programme>
+  <programme start="20261211012600 -0500" stop="20261211014900 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Creo que ofendiste a Don</desc>
+  </programme>
+  <programme start="20261211014900 -0500" stop="20261211021000 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">David Copperfield me drogó</desc>
+  </programme>
+  <programme start="20261211021000 -0500" stop="20261211023300 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Empezaré con el gato</desc>
+  </programme>
+  <programme start="20261211023300 -0500" stop="20261211025600 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">She'll Still Be Dead at Halftime</desc>
+  </programme>
+  <programme start="20261211025600 -0500" stop="20261211031600 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">¿El ocu o el pado?</desc>
+  </programme>
+  <programme start="20261211031600 -0500" stop="20261211033800 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">My Son's Enormous Head</desc>
+  </programme>
+  <programme start="20261211033800 -0500" stop="20261211050000 -0500" channel="WC.co">
+    <title lang="es">All American</title>
+    <desc lang="es">Victory Lap</desc>
+  </programme>
+  <programme start="20261211050000 -0500" stop="20261211062700 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Taikai</desc>
+  </programme>
+  <programme start="20261211062700 -0500" stop="20261211065000 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Wildebeest Implementation</desc>
+  </programme>
+  <programme start="20261211065000 -0500" stop="20261211070900 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Engagement Reaction</desc>
+  </programme>
+  <programme start="20261211070900 -0500" stop="20261211073300 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Roommate Transmogrification</desc>
+  </programme>
+  <programme start="20261211073300 -0500" stop="20261211075700 -0500" channel="WC.co">
+    <title lang="es">The Big Bang Theory</title>
+    <desc lang="es">The Skank Reflex Analysis</desc>
+  </programme>
+  <programme start="20261211075700 -0500" stop="20261211082200 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">The Two Finger Rule</desc>
+  </programme>
+  <programme start="20261211082200 -0500" stop="20261211084500 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Hello, I Am Alan Cousteau</desc>
+  </programme>
+  <programme start="20261211084500 -0500" stop="20261211090800 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Above Exalted Cyclops</desc>
+  </programme>
+  <programme start="20261211090800 -0500" stop="20261211093100 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">La cajita de Sir Lancelot</desc>
+  </programme>
+  <programme start="20261211093100 -0500" stop="20261211095400 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Buenos días, señora panadera</desc>
+  </programme>
+  <programme start="20261211095400 -0500" stop="20261211101700 -0500" channel="WC.co">
+    <title lang="es">Two and a Half Men</title>
+    <desc lang="es">Baseball Was Better With Steroids</desc>
+  </programme>
+  <programme start="20261211101700 -0500" stop="20261211104800 -0500" channel="WC.co">
+    <title lang="es">Cobra Kai</title>
+    <desc lang="es">Temblor</desc>
+  </programme>
+  <programme start="20261211104800 -0500" stop="20261211124900 -0500" channel="WC.co">
+    <title lang="es">G.I. Joe</title>
+    <desc lang="es">Un equipo militar secreto conocido como G.I. Joe lucha por detener a un psicópata fabricante de armas, que quiere tomar el control del mundo a través de la destrucción de algunas de sus más importantes ciudades.</desc>
+  </programme>
+  <programme start="20261211124900 -0500" stop="20261211153700 -0500" channel="WC.co">
+    <title lang="es">Harry Potter y la piedra filosofal</title>
+    <desc lang="es">En su undécimo cumpleaños, el pequeño Harry Potter, huérfano criado por sus despiadados tíos, recibe un peculiar regalo: la invitación a estudiar en Hogwarts, una prestigiosa escuela de hechicería.</desc>
+  </programme>
+  <programme start="20261211153700 -0500" stop="20261211183000 -0500" channel="WC.co">
+    <title lang="es">Harry Potter y la cámara secreta (Versión Extendida)</title>
+    <desc lang="es">Harry ya quiere abandonar la casa de sus tíos, pero inesperadamente se presenta Dobby, un elfo doméstico que le anuncia que correrá un gran peligro si vuelve a Hogwarts. La tranquilidad de Harry desaparecerá cuando llegué a la escuela.</desc>
+  </programme>
+  <programme start="20261211183000 -0500" stop="20261211210000 -0500" channel="WC.co">
+    <title lang="es">Harry Potter y el prisionero de Azkaban</title>
+    <desc lang="es">Sirius Black ha escapado de la prisión de Azkaban y se encuentra tras los pasos de Harry. Junto a Ron, Hermione y un nuevo profesor, Harry enfrentará a Black y a los Dementores mientras trata de develar su misterioso pasado.</desc>
+  </programme>
 </tv>
